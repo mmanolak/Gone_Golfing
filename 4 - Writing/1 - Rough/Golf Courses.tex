@@ -14,7 +14,7 @@
 \usepackage[none]{hyphenat}
 \usepackage{chngcntr}
 \usepackage{enumitem}
-\usepackage{caption} % Added for better table/figure captions
+\usepackage{caption}
 
 % --- BIBLIOGRAPHY SETUP (biblatex) ---
 \usepackage[
@@ -25,7 +25,7 @@
     mincitenames=1 
 ]{biblatex}
 
-\addbibresource{duck.bib} 
+\addbibresource{grass.bib}
 \counterwithin{subsection}{section}
 
 % --- HYPERLINKS AND PDF METADATA ---
@@ -35,7 +35,7 @@
     linkcolor=blue,
     citecolor=blue,
     urlcolor=blue,
-    pdftitle={Proposal: The Lame-Duck's Revenge},
+    pdftitle={Thesis Layout: Golf Course Opportunity Costs},
     pdfauthor={Michael Manolakis},
 }
 
@@ -43,294 +43,110 @@
 \begin{document}
 
 \begin{center}
-    {\huge Theory: The Lame-Duck's Revenge \\}
-    {\large Reasoning Against Term Limits - Exploration \\}
-    {\normalsize Michael Manolakis \textbf{\textemdash} November 18, 2025 \\}
+    {\huge Analysis: Green Golf Courses and Money Funding \\}
+    {\large The Aggregate Opportunity Cost of Recreational Land Use: A Counterfactual Valuation of U.S. Golf Courses \\}
+    {\normalsize Michael Manolakis \textbf{\textemdash} March 31, 2026 \\}
 \end{center}
-
-\raggedright
-\sloppy % Helps with line breaking for long citation commands
-
-\vspace{2cm}
-
-\section*{Abstract}
-
-Why are under-performing leaders so often retained? This paper argues the reason is fear. We develop a theory of the "Retaliation Trap," where a principal's rational fear of a spiteful backlash weakens the accountability mechanism. Our model formalizes an agent's decision to retaliate as a function of procedural injustice, which we argue activates latent, spiteful preferences by violating the agent's psychological contract. We then propose a laboratory experiment to test this core prediction. Using a novel "unlucky winners" design to isolate causality, we test whether an unjust removal is a key driver of post-tenure sabotage. The project provides a new, behaviorally-grounded explanation for institutional inertia and the persistence of low-quality leadership.
 
 \vspace{1cm}
 
-\section*{Literature Review and Theoretical Motivation}
-A central puzzle at the intersection of political science and economics is the observation of "lame-duck" politicians making seemingly destructive policy decisions. The existing literature provides two primary frameworks for understanding end-of-career behavior, yet neither fully accounts for actions that are costly in terms of public approval and appear purely retaliatory.
-
-The first framework, rooted in political economy, models the lame duck as a strategic, rational actor. In these models, incumbents use policy instruments, primarily public debt, to constrain the choices of their successors. This can lead to a "deficit bias," where a government accumulates more debt than is socially optimal, purely to limit the fiscal space of a potential political rival with different spending preferences (\textcite{Alesina1990}; \textcite{Persson1989}; \textcite{Tabellini1991}). While these models powerfully explain strategic behavior, they do not account for actions that offer no clear strategic benefit and seem motivated by non-pecuniary factors. The economic consequences of this lame-duck period are significant; \textcite{Falk2018} provide causal evidence that the policy uncertainty created by a term-limited governor depresses a state's manufacturing investment as firms divert capital to more stable locations.
-
-The second framework, rooted in behavioral economics, has robustly documented that human motivation extends beyond pure self-interest. A vast experimental literature shows that individuals are often willing to pay personal costs to enforce social norms, such as punishing free-riders in public goods games to sustain cooperation (\textcite{Fehr2000}). Crucially for this project, this literature demonstrates a "dark side" to social preferences: a willingness to engage in costly, antisocial behavior. This is not a theoretical curiosity; experiments confirm that spiteful preferences are real, measurable, and surprisingly common. A majority of subjects are willing to pay to "burn" another person's earnings, especially when they feel disadvantaged (\textcite{Zizzo2001}), and many derive a direct "pleasure of being nasty" (\textcite{Abbink2009}). Our model takes these empirically verified preferences seriously, embedding them within a rational-choice framework to understand their institutional consequences.
-
-This research connects these two streams of literature by testing the hypothesis that spiteful social preferences are state-dependent. The core idea, supported by the literature on the psychological foundations of incentives (\textcite{Fehr2002}), is that the institutional context can trigger latent preferences. The loss of a privileged position of control \textemdash a position shown to be intrinsically valuable (\textcite{Estache2025}) \textemdash may be one such trigger. Furthermore, the literature on intergroup conflict suggests that a context of rivalry or betrayal is a powerful activator of antisocial behavior, distinct from simple group identity (\textcite{Abbink2019}).
-
-While the literature has established that lame-duck periods are economically consequential and that individuals harbor latent spiteful preferences, a gap remains in understanding the specific triggers that activate these preferences in a political context. However, the existing evidence from behavioral economics and organizational behavior provides a clear, testable prediction. The literature on intentions-based reciprocity posits that individuals react not just to outcomes, but to the perceived kindness and intent behind an action (\textcite{Falk2006}). From this perspective, an endogenous removal by voters is not a neutral event; it is an intentional act that can be perceived as a violation of the implicit "psychological contract" between a leader and their constituents (\textcite{Robinson1994}). Crucially, such perceived injustices have been shown to trigger significant and costly retaliatory behaviors in real-world settings, such as counterproductive workplace behavior in response to unfair treatment by a principal (\textcite{Greenberg1990}). Taken together, this body of work leads to the hypothesis that an exit mechanism perceived as an intentional, personal betrayal should trigger a fundamentally different \textemdash and stronger \textemdash spiteful response than one perceived as a neutral, institutional rule. This project provides the first direct experimental test of this prediction, investigating whether the mechanism of exit \textemdash an endogenous "betrayal" by one's constituents versus an exogenous, institutionally mandated "term limit" \textemdash is a causal driver of a leader's willingness to engage in costly sabotage.
-
-\textbf{While this paper uses the motivating example of a politician and voters, the theoretical framework applies to any principal-agent relationship characterized by incomplete information about the agent's type and the potential for costly, post-termination externalities.} The core logic extends to contexts such as a corporate board and a CEO, limited partners and a fund manager, or a university and its department chair. Table \ref{tab:generalize} provides a "translation key" for this generalized framework.
-
-\begin{table}[h!]
-\centering
-\captionof{table}{Generalizing the Model's Components}
-\label{tab:generalize}
-\begin{tabular}{p{3cm} p{4.5cm} p{6cm}}
-\hline
-\textbf{Political Model Component} & \textbf{Generalized Term} & \textbf{Examples in Other Contexts} \\
-\hline
-The Representative & The Agent / Incumbent & CEO, fund manager, startup founder, department chair \\
-The Voters & The Principal & Board of Directors, limited partners (LPs), venture capitalists, tenured faculty \\
-``Power-Seeker'' Type & Ego-Driven / Status-Motivated Agent & A CEO focused on empire-building; a founder who resists acquisition \\
-``Public Servant'' Type & Mission-Driven / Pro-Social Agent & A CEO focused on long-term firm value; a founder committed to the product vision \\
-Sabotage / Retaliation & Costly Post-Termination Externality & Fired CEO poaches key talent; departing founder bad-mouths the firm to investors; removed manager disrupts team projects \\
-The Price of Retaliation ($c$) & Cost of Retaliation (Formal \& Informal) & \textit{Formal:} Non-compete / non-disparagement clauses. \textit{Informal:} Damage to professional reputation, loss of social standing. \\
-\hline
-\end{tabular}
-\end{table}
+\begin{abstract}
+    \textit{[Draft this section last. It should be a 150-250 word summary of the entire thesis.]}
+    \begin{itemize}
+        \item \textbf{The Problem:} Briefly state the issue of misallocated urban/suburban land.
+        \item \textbf{Methodology:} Mention your use of spatial data and appraisal techniques.
+        \item \textbf{Core Findings:} Summarize your quantitative findings regarding the true opportunity costs.
+    \end{itemize}
+\end{abstract}
 
 \newpage
 
-\section{Core Research Question}
-Why do leaders who have lost power sometimes engage in acts of sabotage that harm their constituents and offer no clear strategic benefit? Existing theories are insufficient to explain this puzzle. Strategic models of political economy (\textcite{Alesina1990}) explain rational, forward-looking constraints on successors, but not backward-looking, emotional retaliation. Behavioral models of reciprocity (\textcite{Falk2006}) explain reactions to unkind intentions, but do not typically account for the unique context of hierarchy and the loss of earned status.
+\section{Introduction}
 
-This paper bridges this gap by proposing a new, two-sided behavioral model of leadership accountability. We argue that to understand the lame-duck's revenge, one must model not only the leader's psychology but also the voters' strategic response. Our model formalizes the leader's decision as a choice driven by the \textbf{procedural justice} of their removal. An exit perceived as arbitrary or unfair creates a psychological cost that can be offset by the utility derived from retaliation.
+The allocation and regulation of urban and suburban land represent critical challenges within modern spatial economics. In many major United States metropolitan areas, the supply of developable land is highly inelastic, driven largely by restrictive land-use regulations rather than physical geographic constraints \parencite{Glaeser2017, Gyourko2021}. This artificial scarcity has led to a pronounced divergence between the physical cost of construction and the market price of housing, generating a substantial ``zoning tax'' that inflates residential land values \parencite{Glaeser2005, Davis2021}. 
 
-Crucially, we also model the voters' dilemma. Knowing that a leader may retaliate if removed unjustly, when is it rational for voters to enforce accountability? The model shows that under certain conditions, particularly when the cost of sabotage is low, voters may be willing to retain a leader they know is a poor performer, purely to avoid the risk of a spiteful backlash. This provides a novel, behaviorally-grounded explanation for the persistence of low-quality leadership.
+Amidst this intense competition for spatial resources, the American golf course represents a massive and highly specific land-use typology. Historically, real estate developers utilized golf courses as ``surrogate public goods'' to cross-subsidize the construction of master-planned communities, capturing exorbitant price premiums on adjacent residential lots \parencite{Limehouse2012}. However, empirical evidence suggests that the marginal amenity value of proximity to golf courses has depreciated over time as consumer preferences shift toward natural open spaces \parencite{Cho2009}. Despite this structural decline in recreational demand and the escalating value of residential land, hundreds of thousands of acres of prime real estate remain locked in this single-use capacity \parencite{Weinand2025}.
 
-This leads to two central research questions:
+To quantify the macroeconomic inefficiency of this spatial allocation, this thesis applies the foundational real estate appraisal principle of Highest and Best Use (HBU). HBU dictates that land should be valued based on its most profitable, legally permissible, and physically possible use \parencite{AppraisalInstitute2020}. By treating the existing golf course as a baseline, we can establish a counterfactual valuation model to determine the aggregate opportunity cost ($V_{OC}$) of this land. The core economic framework is defined by the following equation:
+
+\begin{equation}
+    V_{OC} = \max(V_{Res}, V_{Ag}) - V_{Current}
+\end{equation}
+
+where $V_{Res}$ represents the land value under a residential development counterfactual, $V_{Ag}$ represents the value under an agricultural counterfactual, and $V_{Current}$ represents the capitalized value of the land in its current recreational use. 
+
+In a frictionless, perfectly competitive market, land would naturally transition to the use that maximizes its residual value. However, the transition of golf course land to its HBU is severely impeded by a dual layer of institutional frictions. Publicly, municipal zoning ordinances frequently prohibit high-density redevelopment. Privately, properties are often encumbered by stale restrictive covenants and Homeowner Association (HOA) agreements that legally mandate the preservation of the golf course in perpetuity, regardless of its financial feasibility \parencite{Ellickson2022, Korngold2024}. 
+
+Because these legal barriers prevent fluid Coasian bargaining and market optimization, this thesis employs a formal \textit{Hypothetical Condition} \parencite{AppraisalInstitute2020}. The analysis proceeds under the assumption of a frictionless legal environment—specifically, the hypothetical dissolution of both exclusionary zoning restrictions and parallel private covenants. This methodological assumption is necessary to isolate and measure the pure economic opportunity cost of the land.
+
+Therefore, this thesis seeks to answer the following core research question: 
 
 \begin{quote}
-\textit{How does the procedural justice of a leader's removal from power affect their incentive to engage in post-employment sabotage, and how does the anticipation of this behavior alter the optimal accountability strategy of their constituents?}
+\textit{What is the aggregate financial opportunity cost of U.S. golf courses when evaluated against their Highest and Best Use counterfactuals of residential, urban, or agricultural development?}
 \end{quote}
+\textit{}
 
-\textbf{\large OR}
+To answer this question, this study constructs a national-level spatial dataset integrating golf course boundaries from OpenStreetMap (OSM) and the Tigris Census database, paired with granular land valuation data from the Federal Housing Finance Agency (FHFA) and the United States Department of Agriculture (USDA). To address missing spatial covariates within the dataset, the analysis utilizes Multiple Imputation by Chained Equations (MICE), ensuring that the final aggregate valuation remains statistically robust and accounts for between-imputation variance \parencite{Burren2018, Rubin1987}. Ultimately, by quantifying this locked land value, this research aims to inform broader policy discussions regarding zoning reform, housing supply, and the economic efficiency of urban land use.
 
-\begin{quote}
-\textit{Can the threat of a leader's retaliatory response to a perceived procedural injustice create a "retaliation trap" that weakens electoral accountability and allows underperforming leaders to remain in power?}
-\end{quote}
+
+\subsection{Roadmap:}
+Started by gathering data from varioius online platforms, eventually leading to the use of Tigris, Open Street Maps, FHFA, and USDA data. Then, I will be using that data to perform a spatial analysis of the land use efficiency of golf courses, and to quantify the opportunity cost of maintaining these recreational spaces. Finally, I will be discussing the implications of my findings for urban planning, zoning laws, and the overall economic efficiency of land use in the United States.
 
 \newpage
 
-\section{A Two-Sided Model of Leadership Accountability}
+\section{Literature Review}
 
-We develop a formal model of a principal-agent relationship between a group of Voters (the Principal) and a Representative (the Agent). The model is a dynamic game of incomplete information that proceeds in two stages. The core innovation is to model the Voters' strategic decision to retain or remove the agent, where that decision is influenced by their beliefs about the agent's type and the agent's potential to impose a costly post-tenure externality.
-
-\subsection{The Environment}
 
 \begin{itemize}
-    \item \textbf{Players:} There is a single Representative (Agent, $R$) and a group of $N$ identical, risk-averse Voters (Principal, $V$).
-    \item \textbf{Timeline:} The game proceeds in discrete time periods $t=1, 2, ..., T$. Each period consists of two stages: Stage 1 (Performance and Election) and Stage 2 (Post-Tenure Decision).
-    
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%%%%%%%%%%%%% IMAGE TO BE MODIFIED LATER %%%%%%%%%%%%%
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%
-%\begin{figure}[h!]
-%\centering
-%\fbox{\begin{minipage}{0.9\textwidth}
-%\textbf{Sequence of a Single Period (t):}
-%\begin{itemize}[leftmargin=*]
-%    \item[\textbf{t=0:}] \textit{Nature's Draw:} Nature draws the Representative's type, $\tau \in \{\text{Good}, \text{Bad}\}$, which is unobservable to the Voters.
-%    
-%    \item[\textbf{Stage 1:}] \textit{Performance and Accountability}
-%    \begin{enumerate}
-%        \item The Representative (Agent) chooses an effort level, $e_t$.
-%        \item A noisy performance score, $s_t$, is realized.
-%        \item The Voters (Principal) observe $s_t$, update their belief $p_t$, and vote to \textbf{Retain} or \textbf{Remove}.
-%    \end{enumerate}
-%    
-%    \item[\textbf{Stage 2:}] \textit{Post-Tenure Decision (if Removed)}
-%    \begin{enumerate}
-%        \item The removed Representative chooses a terminal action, $a \in \{\text{Sabotage}, \text{Help}, \text{Neutral}\}$.
-%        \item A Legacy Externality, $L$, is imposed on the Voters.
-%        \item All payoffs for the period are realized. The game ends for the removed agent. If retained, the game proceeds to period $t+1$.
-%    \end{enumerate}
-%\end{itemize}
-%\end{minipage}}
-%\captionof{figure}{Timeline of the Two-Sided Accountability Game}
-%\label{fig:timeline}
-%\end{figure}
-%
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%%%%%%%%%%%%% END OF IMAGE SECTION %%%%%%%%%%%%%%%%%
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-    \item \textbf{Incomplete Information (Agent Types):} The Representative is one of two unobservable types, $\tau \in \{\text{Good}, \text{Bad}\}$. Nature draws the Representative's type at the beginning of the game. The Voters share a common prior belief that the Representative is the `Good' type with probability $p_0 \in (0,1)$.
-    \begin{itemize}
-        \item A \textbf{Good} type is a ``Public Servant'' with a low cost of effort.
-        \item A \textbf{Bad} type is a ``Power-Seeker'' with a high cost of effort and a stronger disposition for retaliation.
-    \end{itemize}
-\end{itemize}
-
-\subsection{Psychological Microfoundations of Agent Types}
-The distinction between ``Good'' (Public Servant) and ``Bad'' (Power-Seeker) types is grounded in established psychological literature. The ``Power-Seeker'' archetype is consistent with individuals exhibiting traits from the ``Dark Triad'' of personality: narcissism, Machiavellianism, and psychopathy (\textcite{Paulhus2002}). For such individuals, status and control are intrinsically valuable. Consequently, an involuntary and personal removal from power can be perceived as a significant ego threat or ``narcissistic injury,'' providing a strong psychological motivation for retaliation.
-
-Furthermore, the literature on self-selection suggests that individuals with these specific dispositions are more likely to seek out positions of power and authority in the first place (\textcite{Carnahan2007}). This provides a behavioral rationale for why the ``Power-Seeker'' type, with their latent preference for retaliation, may be disproportionately represented in leadership roles, making the threat of sabotage a credible concern for any principal. The ``Public Servant,'' in contrast, represents a pro-social or mission-driven agent whose utility is more closely aligned with the principal's long-term success.
-
-The motivation for retaliation is not abstract; it is a predictable reaction to a perceived violation of an implicit contract (\textcite{Robinson1994}). The work of \textcite{Greenberg1990} provides a powerful real-world analogue. In his study, employees who perceived a pay cut as unfair (a violation of the firm's implicit promise of fair compensation) engaged in costly, backward-looking retaliation in the form of increased theft. Similarly, our 'Power-Seeker' is not spiteful in a vacuum; their willingness to retaliate is activated by the principal's perceived breach of the psychological contract—'I provided a level of performance I deemed adequate, and you broke the deal by removing me.'
-
-\subsection{Stage 1: Performance and Election}
-
-\begin{itemize}
-    \item \textbf{Representative's Action:} In each period $t$, the incumbent Representative chooses an effort level $e_t \in [0, \infty)$. Exerting effort incurs a type-dependent cost, $C(e_t, \tau)$. We assume a standard convex cost function, where the cost is higher for the `Bad' type for any given effort level.
-    \item \textbf{Performance Outcome:} The Representative's effort produces a score, $s_t$, which is a noisy signal of their effort. For simplicity, let $s_t = e_t + \epsilon_t$, where $\epsilon_t$ is a random shock with a mean of zero. This score generates a collective result, $\Pi(s_t)$, for the Voters.
-    \item \textbf{Voters' Action (The Accountability Mechanism):} After observing the performance $s_t$, the Voters, based upon a majority decision, decide whether to \textbf{Retain} or \textbf{Remove} the Representative.
-    \item \textbf{Belief Updating:} Upon observing $s_t$, the Voters update their prior belief, $p_{t-1}$, to a posterior belief, $p_t$, about the probability that the incumbent is a `Good' type, using Bayes' Rule. A higher-than-expected score increases this belief.
-\end{itemize}
-
-\subsection{Stage 2: The Post-Tenure Decision}
-
-If the Representative is removed (either by the Voters' choice or by an exogenous rule), they enter Stage 2. They make a one-time, terminal decision by choosing an action $a$ from the set $A = \{\text{Sabotage}, \text{Help}, \text{Neutral}\}$.
-
-\begin{itemize}
-    \item \textbf{The Legacy Externality:} This action imposes an externality, $L$, on the Voters' welfare in the subsequent period.
-    \begin{itemize}
-        \item If $a = \text{Sabotage}$, the Voters incur a cost: $L = -C_S < 0$.
-        \item If $a = \text{Help}$, the Voters receive a benefit: $L = B_H > 0$.
-        \item If $a = \text{Neutral}$, there is no externality: $L = 0$.
-    \end{itemize}
-    \item \textbf{The Representative's Payoff:} The Representative's utility from this terminal action is a function of their final wealth, the cost of the action, and a psychological utility term, $\psi(a, k, \tau)$, which depends on the action, the mechanism of removal ($k$), and their type ($\tau$).
-    \begin{equation*}
-        U_R(a|k, \tau) = W - C(a) + \psi(a, k, \tau)
-    \end{equation*}
-    We assume that the psychological utility from sabotage for the `Bad' type is significantly higher following an unjust removal: $\psi(\text{Sabotage} | \text{Unjust}, \text{Bad}) > 0$.
-\end{itemize}
-
-\subsection{Payoffs and Equilibrium Concept}
-
-\begin{itemize}
-    \item \textbf{Representative's Payoff:} In each period they remain in office, the Representative receives a fixed wage, $w$. Their total expected utility is the sum of wages received, minus the costs of effort, plus the expected utility from their terminal Stage 2 decision.
-    \item \textbf{Voters' Payoff:} In each period, the Voters receive their share of the collective good, $\Pi(s_t)$. If a Representative is removed, their payoff in the next period is reduced by the expected Legacy Cost, $E[L(k)]$.
-    \item \textbf{Equilibrium Concept:} The solution concept for this game is \textbf{Perfect Bayesian Equilibrium (PBE)}. A PBE consists of a strategy for each type of Representative, a strategy for the Voters, and a system of beliefs for the Voters, such that all strategies are optimal given the beliefs, and the beliefs are consistent with the strategies via Bayes' Rule.
+    \item \textbf{Theoretical Foundation:} Discuss the economic principles underlying your analysis, particularly ``Highest and Best Use'' from an appraisal and economic theory perspective.
+    \item \textbf{Prior Empirical Work:} Summarize existing research on recreational land use, property valuation, spatial land use, and urban sprawl.
+    \item \textbf{Your Contribution:} Explicitly state how your thesis fills the gap identified in the introduction (e.g., bringing granular appraisal techniques to specific spatial data).
 \end{itemize}
 
 \newpage
 
-\section{Model Analysis and Theoretical Predictions}
-
-Having established the components of the game, we now analyze the strategic interactions to derive the model's equilibrium predictions. The core of the analysis focuses on how the voters' accountability decision is shaped by their anticipation of the Representative's type-dependent, post-tenure actions.
-
-\subsection{Characterizing the Perfect Bayesian Equilibrium}
-
-The game is solved by finding the Perfect Bayesian Equilibrium (PBE). This consists of a set of strategies and beliefs for all players that are mutually optimal.
-
+\section{Theoretical Framework}
 \begin{itemize}
-    \item \textbf{The Representative's Strategy:} The Representative's strategy is a pair of effort choices, one for each type, $e_t^*(\tau)$. In any period $t$, the Representative chooses an effort level to balance the immediate cost of that effort against the increased probability of being retained and earning future wages. A `Good' type, having a lower cost of effort, will find it optimal to choose a higher effort level than a `Bad' type in order to signal their quality to the voters.
-
-    \item \textbf{The Voters' Strategy and Beliefs:} The Voters' strategy is a removal rule. After observing the performance score $s_t$, they first update their belief from $p_{t-1}$ to $p_t$ using Bayes' Rule. They then vote to \textbf{Remove} the incumbent if the expected utility from a new, random Representative is greater than the expected utility from retaining the incumbent for another period. This decision critically depends on the expected ``Legacy Cost,'' $E[L(k)]$, which is the damage they anticipate a removed Representative will inflict. This decision calculus, while framed in terms of expected utility, is also consistent with the robust behavioral finding of 'altruistic punishment' (\textcite{Fehr2000}). This literature shows that individuals are willing to incur personal costs to punish others who violate social norms (such as norms of adequate performance), even without a direct future benefit. This provides a behavioral foundation for why voters would enforce accountability by removing a poorly performing leader.
+    \item \textbf{The Baseline:} Define how land \textit{should} be allocated in a frictionless, perfectly competitive market.
+    \item \textbf{The Inefficiency:} Model the current reality. Detail how zoning laws, tax subsidies, or institutional inertia keep land in a sub-optimal state.
+    \item \textbf{The Mechanics of Cost:} Detail the equations or logical framework you will use to define and measure ``opportunity cost'' in this specific context (e.g., foregone tax revenue, foregone housing density).
 \end{itemize}
-
-The equilibrium is characterized by a delicate balance. The Representative's effort is a signal designed to influence the voters' beliefs. The voters' removal rule is a screening device designed to weed out `Bad' types, but it is constrained by the fear of triggering a costly retaliatory response.
-
-\subsection{Comparative Statics: The Price of Retaliation}
-
-The model's most powerful insights come from analyzing how the equilibrium changes as we vary the key parameter $c$, the Representative's personal cost of engaging in sabotage or helping. This parameter can be interpreted as the strength of the institutional and normative constraints on a lame-duck leader. We analyze the equilibrium behavior at the two extremes of this parameter.
-
-\subsubsection{Proposition 1: The Retaliation Trap (Low Cost of Retaliation)}
-
-\textbf{As the price of retaliation approaches zero ($c \to 0$):}
-\begin{enumerate}
-    \item The condition for a removed `Bad' type to engage in sabotage, $\psi(\text{Sabotage} | \text{Unjust}, \text{Bad}) > c$, is met with near certainty. The threat of sabotage becomes maximally credible.
-    \item Rational voters anticipate this. The expected Legacy Cost, $E[L(k)]$, becomes a large negative value, significantly increasing the cost of removing any Representative who might be a `Bad' type.
-    \item \textbf{Equilibrium Prediction:} To avoid this crippling cost, voters will lower their performance standards for retention. They will knowingly tolerate underperforming Representatives whom they believe to be `Bad' types. This leads to a \textbf{``Retaliation Trap''} equilibrium, where accountability is weak and low-quality leaders are entrenched due to the high cost of deposing them. The removal rate will be at its minimum.
-\end{enumerate}
-
-The intuition for this result is as follows: When the personal cost of revenge is low, the threat of it becomes highly credible. Rational voters, anticipating that a removed 'Power-Seeker' will almost certainly inflict costly damage, become rationally fearful. To avoid this guaranteed negative outcome, they strategically lower their performance standards, knowingly tolerating a leader they otherwise would have fired. This creates a trap where the principal's accountability mechanism is weakened by the agent's credible threat of a spiteful backlash.
-
-\subsubsection{Proposition 2: The Pure Accountability Equilibrium (High Cost of Retaliation)}
-
-\textbf{As the price of retaliation becomes prohibitively high ($c \to \infty$):}
-\begin{enumerate}
-    \item The condition for sabotage can never be met. Retaliation is not a credible threat from any type of Representative.
-    \item Rational voters anticipate this. The expected Legacy Cost, $E[L(k)]$, is zero. The threat of post-tenure externalities is removed from their decision calculus.
-    \item \textbf{Equilibrium Prediction:} The voters' decision simplifies to a pure performance evaluation. They are free to remove any Representative whose performance leads them to believe that a random replacement would be better. This leads to a \textbf{``Pure Accountability''} equilibrium, where retention is based on merit. The removal rate will be at its highest.
-\end{enumerate}
-
-The intuition here is the inverse. When formal or informal institutions make retaliation prohibitively costly for the agent, the threat of sabotage is no longer credible. With the fear of a post-tenure externality removed from their calculus, the voters' decision simplifies to a pure evaluation of merit. They are free to remove any leader whose performance is subpar, leading to an efficient equilibrium where accountability is strong and retention is based solely on performance.
-
-\subsection{Implications: The Institutional Role of Raising Retaliation Costs}
-
-This comparative static analysis provides the central theoretical contribution of the paper. It offers a novel, behaviorally-grounded justification for the importance of institutions that constrain outgoing leaders. The model demonstrates that the ``price of retaliation,'' $c$, is not merely a background parameter but a critical determinant of the quality of governance.
-
-In the real world, $c$ can be interpreted as the strength of various formal and informal institutions:
-\begin{itemize}
-    \item \textbf{Formal Institutions:} Laws and regulations that create legal jeopardy for outgoing leaders who engage in destructive acts.
-    \item \textbf{Reputational Costs:} A strong, free press and an active civil society that can publicly shame a spiteful leader, damaging their legacy and future career prospects.
-    \item \textbf{Social Norms:} A robust political culture where post-tenure retaliation is considered taboo and illegitimate, imposing a high psychological cost on any leader who considers it.
-\end{itemize}
-
-The model's primary policy implication is that a key, and previously un-theorized, function of these democratic institutions is to raise the price of retaliation. By making retaliation prohibitively costly, these institutions can shift the entire political system from a dysfunctional ``Retaliation Trap'' equilibrium towards a more efficient ``Pure Accountability'' one, ultimately improving the quality of leadership and governance.
-
-Furthermore, the background social context can be a powerful determinant of the baseline 'price of retaliation.' The work of \textcite{Herrmann2008} on antisocial punishment across societies is particularly relevant. They find that in societies with weak norms of civic cooperation and a weak rule of law, the punishment of pro-social actors is more prevalent. This suggests that the parameter $c$ in our model is not a universal constant but is itself a function of these deeper institutional characteristics. This leads to a novel, macro-level prediction: The 'Retaliation Trap' is more likely to be a stable political equilibrium in countries with weaker civic norms, as the informal social costs of a leader's post-tenure sabotage are significantly lower.
 
 \newpage
 
-\section{Proposed Pilot Experiment}
-
-To provide a first, proof-of-concept validation of our theory's core predictions, we propose a laboratory experiment. The experiment is not designed to test every nuance of the full formal model, but to provide a clean, causal test of its central mechanism: the hypothesis that the procedural justice of a leader's removal is a key driver of their willingness to engage in post-tenure sabotage.
-
-\subsection{Experimental Design and Key Treatments}
-
-The experiment is a dynamic, principal-agent game played over an indefinite horizon, with a continuation probability of 80\% after each round (\textcite{DalBo2005}). In each round, a ``Representative'' and three ``Voters'' perform a real-effort `slider task' (\textcite{Gill2012}). The Representative receives a fixed salary, while their performance, combined with the Voters' performance, generates a collective pot for the Voters.
-
-At the end of their tenure, a Representative makes a final decision that dynamically alters the productivity parameters for the succeeding group (the ``Legacy Mechanism''). This choice is between a costly `Sabotage (-)' action, a costly `Help (+)' action, or a `Neutral' action.
-
-The underlying game structure is held constant across three key treatments. The only difference is the institutional rule that governs the Representative's exit:
-
+\section{Data and Methodology}
 \begin{itemize}
-    \item \textbf{Treatment 1 (No Vote Term):} Voters cannot vote. The Representative serves a fixed, three-round term and is then automatically removed. This treatment measures the baseline reaction to an exogenous exit in the absence of any electoral accountability.
-
-    \item \textbf{Treatment 2 (Probabilistic Removal):} Voters can vote to remove the Representative after each round. The removal is probabilistic: a Representative who \textbf{loses} the vote is removed with 90\% probability, while one who \textbf{wins} is still removed with 10\% probability (framed as a ``random administrative review''). This design is critical for creating a sample of ``unlucky winners'' to solve the selection bias problem.
-
-    \item \textbf{Treatment 3 (Term Limit):} Voters can vote to remove the Representative after each round. Stage 2 is triggered only if the Representative \textit{survives} their full three-round term and is then automatically removed by the institutional rule. This treatment measures the reaction to a procedurally just, expected exit under accountability.
+    \item \textbf{Data Sources:} Introduce your datasets (Tigris, OSM, FHFA, USDA). Detail what each dataset provides (boundaries, topography, historical valuations).
+    \item \textbf{Data Exclusions \& Scope:} Define the boundaries of your study. Explain the methodological choice to rely on granular parcel/regional data rather than broad aggregates (like BEA Total Private Land Value data) to maintain precise local framing.
+    \item \textbf{Empirical Strategy:} Explain the step-by-step process of your analysis (e.g., spatial regression, comparative market analysis).
+    \item \textbf{Variables:} Clearly define your dependent and independent variables.
 \end{itemize}
 
-\subsection{Testable Hypotheses}
-This design allows for a direct test of the core predictions derived from our formal model:
-\begin{enumerate}
-    \item \textbf{The Procedural Injustice Effect (Causal Test):} This is the central hypothesis. It tests whether an unexpected, arbitrary removal triggers a stronger spiteful preference than an expected, institutional one, holding performance and voter approval constant.
-    \begin{itemize}
-        \item \textbf{Prediction:} The proportion of Representatives choosing to sabotage among the ``unlucky winners'' in Treatment 2 will be significantly higher than the proportion among the survivors in Treatment 3.
-    \end{itemize}
+\newpage
 
-    \item \textbf{The Effect of Accountability:} This hypothesis tests whether the mere presence of an accountability mechanism (even if survived) alters behavior relative to a context with no accountability at all.
-    \begin{itemize}
-        \item \textbf{Prediction:} The proportion of Representatives choosing to sabotage will be different in Treatment 3 (Term Limit) compared to Treatment 1 (No Vote Term).
-    \end{itemize}
-\end{enumerate}
+\section{Empirical Results}
+\begin{itemize}
+    \item \textbf{Descriptive Statistics:} Provide a high-level overview of the data (e.g., total acreage analyzed, average current valuations).
+    \item \textbf{Main Findings:} Present the core quantitative results of your analysis. What is the calculated opportunity cost?
+    \item \textbf{Robustness Checks:} Address potential counterarguments. How do your results hold up if you change your assumptions about development costs or housing demand?
+\end{itemize}
 
-\section{Data and Econometric Strategy}
+\newpage
 
-\subsection{Pre-Experimental Measures: The Personality Battery}
-To control for individual heterogeneity and test for the influence of stable personality traits, a pre-experimental ``Personality Battery'' will be administered. This battery consists of three canonical one-shot games: the Dictator Game, the Joy of Destruction Game, and the Ultimatum Game. This will provide pre-treatment measures of each participant's baseline altruism, spite, and negative reciprocity.
+\section{Discussion and Policy Implications}
+\begin{itemize}
+    \item \textbf{Interpretation:} Translate the raw numbers into real-world economic impacts. What is the actual cost to a municipality holding this land as a golf course?
+    \item \textbf{Policy Recommendations:} What should zoning boards, appraisers, or city planners do with this information? Should tax structures or zoning designations change?
+    \item \textbf{Limitations:} Be candid about what your model and data cannot perfectly capture.
+\end{itemize}
 
-\subsection{Data Analysis Strategy}
-The analysis will proceed in two stages, mirroring the two-pronged strategy for addressing the confound of representative performance.
-
-\begin{enumerate}
-    \item \textbf{Primary Analysis (Design-Based):} The primary test of the ``Procedural Injustice Effect'' will be a simple, non-parametric two-sample proportion test. We will compare the sabotage rate of the \textbf{``unlucky winners''} from Treatment 2 with the sabotage rate of the term-limited survivors from Treatment 3. As both groups were validated by the voters, this comparison holds underlying performance constant by design and provides our cleanest identification of the causal effect.
-
-    \item \textbf{Secondary Analysis (Regression-Based):} As a secondary and complementary analysis, we will use a regression framework to explore the role of performance more directly and to test for heterogeneous effects. We will estimate a series of Probit models where the dependent variable is a binary indicator for sabotage.
-    \begin{itemize}
-        \item The models will include treatment dummies and a rich set of nuanced performance metrics (average score, slope, volatility, and relative performance).
-        \item The central regression test is whether the treatment effects remain significant after controlling for this full set of performance metrics.
-        \item Finally, we will include the data from the Personality Battery as covariates and interact them with the treatment dummies to test for heterogeneous treatment effects, providing a direct test of the ``responsibility alleviation'' mechanism for pre-identified ``spiteful'' types.
-    \end{itemize}
-\end{enumerate}
-
-\section{Discussion and Broader Implications}
-Beyond lame-duck politics, the ``Retaliation Trap'' provides a new lens for understanding dysfunction in other principal-agent settings.
-
-In the corporate world, for instance, this model can explain why boards of directors often seem slow to fire an underperforming but powerful founder-CEO. Their rational fear is not just of a messy leadership transition, but of the founder actively sabotaging the firm by poaching key talent, filing lawsuits, or publicly questioning the board's competence. The institution of a ``golden parachute'' can be reinterpreted through this lens: it is not merely a reward for service, but a strategic tool to raise the ex-leader's opportunity cost of retaliation, effectively buying peace and ensuring a smooth transition by making spite prohibitively expensive.
-
-Similarly, the model applies to investment contexts. For a company with a powerful majority shareholder, minority shareholders may tolerate value-destroying decisions because the cost of challenging that shareholder (e.g., through a proxy fight) could provoke a catastrophic response. Fearing that an angered majority owner might deliberately tank the company out of spite rather than cede control, minority owners may rationally choose to accept poor performance, trapping the firm in a low-value equilibrium. This framework highlights that in any hierarchy, the principal's power to hold an agent accountable is constrained by the agent's power to retaliate.
+\newpage
 
 \section{Conclusion}
-This project follows the tradition of using controlled laboratory experiments as a ``wind tunnel'' to test the predictions of formal theory (\textcite{Ostrom2006}). The proposed pilot experiment is not intended to be a perfect representation of any specific political context. Rather, its purpose is to provide a clean, causal test of the fundamental behavioral mechanisms at the heart of our theoretical model.
-
-By demonstrating that the procedural justice of a leader's removal is a powerful and statistically significant driver of their willingness to engage in post-tenure sabotage, this experiment would provide the first empirical support for our two-sided theory of accountability. It would establish a firm foundation for a new research agenda exploring the behavioral underpinnings of political transitions and the institutional solutions, such as raising the ``price of retaliation,'' that can mitigate the risk of a lame-duck's revenge.
+\begin{itemize}
+    \item \textbf{Summary:} A concise restatement of the problem, your method, and your definitive findings.
+    \item \textbf{Future Research:} Where should future economic research pick up where your thesis leaves off?
+\end{itemize}
 
 \newpage
 
