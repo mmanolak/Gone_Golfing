@@ -38,19 +38,20 @@ mice_output <- readRDS(mice_object_path)
 fhfa_path <- "Land_Prices_Counties.csv" # Confirm file name
 fhfa_data <- read_csv(fhfa_path, show_col_types = FALSE) %>%
     # Filter for most recent year avail (Assume 2022 based on file checks)
-    filter(Year == max(Year)) %>%
+    filter(year == max(year)) %>%
     mutate(
         # Pad FIPS to 5 digits
-        FIPS = str_pad(as.character(FIPS), 5, pad = "0"),
-        FHFA_Price_Per_Acre = LandPricePerAcre # Adjust column name if needed
+        FIPS = str_pad(as.character(fips), 5, pad = "0"),
+        FHFA_Price_Per_Acre = land_val_std # Adjust column name if needed
     ) %>%
     select(FIPS, FHFA_Price_Per_Acre)
 
 # D. USDA Agricultural Land Values (Rural Proxy)
 usda_path <- "USDA_Ag_State_2025.csv"
 usda_data <- read_csv(usda_path, show_col_types = FALSE) %>%
-    mutate(USDA_Ag_Price = `Total Ag Land (Incl Buildings)`) %>% # Use Total Ag
-    select(state_abbr = State, USDA_Ag_Price)
+    filter(measure_type == "Total Ag Land (Incl Buildings)") %>%
+    mutate(USDA_Ag_Price = value_numeric) %>% # Use Total Ag
+    select(state_abbr, USDA_Ag_Price)
 
 # E. Rural-Urban Continuum Codes (RUCC)
 # Note: If file missing, script will warn.
@@ -159,7 +160,9 @@ for (i in 1:5) {
     # Assuming 'mice_output' was run on a dataframe that is row-aligned with 'golf_master'.
 
     # Add FIPS/State from master
-    data_i_aug <- cbind(data_i, golf_master %>% select(county_fips, state))
+    data_i_aug <- data_i %>%
+        left_join(golf_master %>% select(course_id, county_fips), by = "course_id") %>%
+        mutate(final_acreage = acreage)
 
     # Apply Valuation
     data_valued <- apply_valuation(data_i_aug, fhfa_data, usda_data, rucc_data)

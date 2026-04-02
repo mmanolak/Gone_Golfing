@@ -16,41 +16,5 @@
   {}
 \endgroup
 
-
-\refsection{0}
-  \datalist[entry]{nyt/global//global/global/global}
-    \entry{AppraisalInstitute2020}{book}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=2fc92574ef23362c14a4abecc71ba49b}{%
-           family={{Appraisal Institute}},
-           familyi={A\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Chicago, IL}%
-      }
-      \list{publisher}{1}{%
-        {Appraisal Institute}%
-      }
-      \strng{namehash}{2fc92574ef23362c14a4abecc71ba49b}
-      \strng{fullhash}{2fc92574ef23362c14a4abecc71ba49b}
-      \strng{fullhashraw}{2fc92574ef23362c14a4abecc71ba49b}
-      \strng{bibnamehash}{2fc92574ef23362c14a4abecc71ba49b}
-      \strng{authorbibnamehash}{2fc92574ef23362c14a4abecc71ba49b}
-      \strng{authornamehash}{2fc92574ef23362c14a4abecc71ba49b}
-      \strng{authorfullhash}{2fc92574ef23362c14a4abecc71ba49b}
-      \strng{authorfullhashraw}{2fc92574ef23362c14a4abecc71ba49b}
-      \field{sortinit}{A}
-      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{edition}{15th}
-      \field{isbn}{978-1935328780}
-      \field{title}{The Appraisal of Real Estate}
-      \field{year}{2020}
-    \endentry
-  \enddatalist
-\endrefsection
 \endinput
 
