@@ -1,15 +1,15 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
-[1] Config.pm:331> INFO - Logfile is 'Golf Courses - Revision.blg'
-[118] biber-MSWIN64:342> INFO - === 
-[198] Biber.pm:421> INFO - Reading 'Golf Courses - Revision.bcf'
-[387] Biber.pm:1002> INFO - Found 1 citekeys in bib section 0
-[406] Biber.pm:4487> INFO - Processing section 0
-[417] Biber.pm:4678> INFO - Looking for bibtex file 'grass.bib' for section 0
-[533] bibtex.pm:1713> INFO - LaTeX decoding ...
-[592] bibtex.pm:1519> INFO - Found BibTeX data source 'grass.bib'
-[655] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[656] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[656] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'en-US'
-[656] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[658] bbl.pm:676> INFO - Writing 'Golf Courses - Revision.bbl' with encoding 'UTF-8'
-[661] bbl.pm:779> INFO - Output to Golf Courses - Revision.bbl
+[3] Config.pm:331> INFO - Logfile is 'Golf Courses - Revision.blg'
+[246] biber-MSWIN64:342> INFO - === 
+[400] Biber.pm:421> INFO - Reading 'Golf Courses - Revision.bcf'
+[560] Biber.pm:1002> INFO - Found 1 citekeys in bib section 0
+[584] Biber.pm:4487> INFO - Processing section 0
+[612] Biber.pm:4678> INFO - Looking for bibtex file 'grass.bib' for section 0
+[752] bibtex.pm:1713> INFO - LaTeX decoding ...
+[802] bibtex.pm:1519> INFO - Found BibTeX data source 'grass.bib'
+[944] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[945] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[945] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[945] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[947] bbl.pm:676> INFO - Writing 'Golf Courses - Revision.bbl' with encoding 'UTF-8'
+[950] bbl.pm:779> INFO - Output to Golf Courses - Revision.bbl

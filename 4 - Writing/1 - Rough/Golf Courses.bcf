@@ -2387,6 +2387,22 @@
     <bcf:citekey order="8" intorder="1">AppraisalInstitute2020</bcf:citekey>
     <bcf:citekey order="9" intorder="1">Burren2018</bcf:citekey>
     <bcf:citekey order="9" intorder="2">Rubin1987</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">Davis2008</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">Davis2021</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">Glaeser2005</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">Gyourko2021</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">Glaeser2017</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">Rosen1974</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">Limehouse2010</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">Limehouse2012</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">Cho2009</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">Weinand2025</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">Coase1960</bcf:citekey>
+    <bcf:citekey order="21" intorder="1">Fischel2015</bcf:citekey>
+    <bcf:citekey order="22" intorder="1">Cheshire2002</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">Ellickson2022</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">Korngold2024</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">AppraisalInstitute2020</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nyt">

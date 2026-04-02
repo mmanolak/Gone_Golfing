@@ -93,6 +93,52 @@
       \field{year}{2018}
       \keyw{Multivariate analysis ; Multiple imputation (Statistics) ; Missing observations (Statistics)}
     \endentry
+    \entry{Cheshire2002}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a702f4bfec60cf45b6887e52a47842e0}{%
+           family={Cheshire},
+           familyi={C\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=001de353e20c8f65223de15890d1c1f5}{%
+           family={Sheppard},
+           familyi={S\bibinitperiod},
+           given={Stephen},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier Inc}%
+      }
+      \strng{namehash}{c81fe731f38ca4767fdb1c4eb535d04d}
+      \strng{fullhash}{c81fe731f38ca4767fdb1c4eb535d04d}
+      \strng{fullhashraw}{c81fe731f38ca4767fdb1c4eb535d04d}
+      \strng{bibnamehash}{c81fe731f38ca4767fdb1c4eb535d04d}
+      \strng{authorbibnamehash}{c81fe731f38ca4767fdb1c4eb535d04d}
+      \strng{authornamehash}{c81fe731f38ca4767fdb1c4eb535d04d}
+      \strng{authorfullhash}{c81fe731f38ca4767fdb1c4eb535d04d}
+      \strng{authorfullhashraw}{c81fe731f38ca4767fdb1c4eb535d04d}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper presents an empirical methodology for the evaluation of the benefits and costs of land use planning. The technique is applied in the context of the Town and Country Planning System of the UK, and examines the gross and net benefits of land use regulation and their distribution across income groups. The results show that the welfare and distributional impacts can be large.}
+      \field{issn}{0094-1190}
+      \field{journaltitle}{Journal of urban economics}
+      \field{number}{2}
+      \field{title}{The welfare economics of land use planning}
+      \field{volume}{52}
+      \field{year}{2002}
+      \field{pages}{242\bibrangedash 269}
+      \range{pages}{28}
+      \keyw{City planning ; Economics ; Land use ; Regulation ; Urban economics ; Urban policy ; Welfare economics ; Zoning}
+    \endentry
     \entry{Cho2009}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=8110dd364cfd2a144aab10c8f9687d09}{%
@@ -154,8 +200,51 @@
       \range{pages}{23}
       \keyw{Architecture Domestic ; Bodies of water ; Census ; Econometric models ; Economic geography ; Golf ; Golf courses ; High schools ; Housing ; Land use ; Models Statistical ; Open spaces ; Parks ; Regression analysis ; Size ; Tennessee ; Time ; Water-supply}
     \endentry
+    \entry{Coase1960}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b038aea8674289550c5a31f3dabf6120}{%
+           family={Coase},
+           familyi={C\bibinitperiod},
+           given={R.\bibnamedelimi H.},
+           giveni={R\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {Chicago}%
+      }
+      \list{publisher}{1}{%
+        {University of Chicago Press}%
+      }
+      \strng{namehash}{b038aea8674289550c5a31f3dabf6120}
+      \strng{fullhash}{b038aea8674289550c5a31f3dabf6120}
+      \strng{fullhashraw}{b038aea8674289550c5a31f3dabf6120}
+      \strng{bibnamehash}{b038aea8674289550c5a31f3dabf6120}
+      \strng{authorbibnamehash}{b038aea8674289550c5a31f3dabf6120}
+      \strng{authornamehash}{b038aea8674289550c5a31f3dabf6120}
+      \strng{authorfullhash}{b038aea8674289550c5a31f3dabf6120}
+      \strng{authorfullhashraw}{b038aea8674289550c5a31f3dabf6120}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper is concerned with those actions of business firms which have harmful effects on others. The standard example is that of a factory the smoke from which has harmful effects on those occupying neighbouring properties. The economic analysis of such a situation has usually proceeded in terms of a divergence between the private and social product of the factory, in which economists have largely followed the treatment of Pigou in The Economics of Welfare. The conclusions to which this kind of analysis seems to have led most economists is that it would be desirable to make the owner of the factory liable for the damage caused to those injured by the smoke, or alternatively, to place a tax on the factory owner varying with the amount of smoke produced and equivalent in money terms to the damage it would cause, or finally, to exclude the factory from residential districts.}
+      \field{issn}{0022-2186}
+      \field{journaltitle}{The Journal of law \& economics}
+      \field{number}{4}
+      \field{title}{The Problem of Social Cost}
+      \field{volume}{56}
+      \field{year}{2013}
+      \field{pages}{837\bibrangedash 877}
+      \range{pages}{41}
+      \keyw{Capital costs ; Crop science ; Crops ; Economists ; Externalities (Economics) ; Money ; Property ; Railroad trains ; Smoke ; Social Factors}
+    \endentry
     \entry{Davis2021}{article}{}{}
-      \name{author}{4}{}{%
+      \name{author}{4}{ul=2}{%
         {{un=0,uniquepart=base,hash=1386da529a29c518ff03791559e427d0}{%
            family={Davis},
            familyi={D\bibinitperiod},
@@ -187,12 +276,12 @@
       \list{publisher}{1}{%
         {Elsevier B.V}%
       }
-      \strng{namehash}{458e0c8acbc573206663455790ce1cc5}
+      \strng{namehash}{7f06b989bb3bcbbada6f1ba613a8b190}
       \strng{fullhash}{6fc0d2b72f73157724837195f7881c0e}
       \strng{fullhashraw}{6fc0d2b72f73157724837195f7881c0e}
-      \strng{bibnamehash}{458e0c8acbc573206663455790ce1cc5}
-      \strng{authorbibnamehash}{458e0c8acbc573206663455790ce1cc5}
-      \strng{authornamehash}{458e0c8acbc573206663455790ce1cc5}
+      \strng{bibnamehash}{7f06b989bb3bcbbada6f1ba613a8b190}
+      \strng{authorbibnamehash}{7f06b989bb3bcbbada6f1ba613a8b190}
+      \strng{authornamehash}{7f06b989bb3bcbbada6f1ba613a8b190}
       \strng{authorfullhash}{6fc0d2b72f73157724837195f7881c0e}
       \strng{authorfullhashraw}{6fc0d2b72f73157724837195f7881c0e}
       \field{sortinit}{D}
@@ -209,6 +298,55 @@
       \field{year}{2021}
       \field{pages}{413\bibrangedash 431}
       \range{pages}{19}
+    \endentry
+    \entry{Davis2008}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1386da529a29c518ff03791559e427d0}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Morris\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=20817a2b1b43f4900601dbf0802c6109}{%
+           family={Palumbo},
+           familyi={P\bibinitperiod},
+           given={Michael\bibnamedelima G.},
+           giveni={M\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{f40378f3a174c5417d620ece57564f19}
+      \strng{fullhash}{f40378f3a174c5417d620ece57564f19}
+      \strng{fullhashraw}{f40378f3a174c5417d620ece57564f19}
+      \strng{bibnamehash}{f40378f3a174c5417d620ece57564f19}
+      \strng{authorbibnamehash}{f40378f3a174c5417d620ece57564f19}
+      \strng{authornamehash}{f40378f3a174c5417d620ece57564f19}
+      \strng{authorfullhash}{f40378f3a174c5417d620ece57564f19}
+      \strng{authorfullhashraw}{f40378f3a174c5417d620ece57564f19}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Combining data from several sources, we build a database of home values, the cost of housing structures, and residential land values for 46 large US metropolitan areas from 1984 to 2004. Our analysis of these new data reveal that since the mid-1980s residential land values have appreciated over a much wider range of cities than is commonly believed. And, since 1998, almost all large US cities have seen significant increases in real residential land prices. Averaging across the cities in our sample, by year-end 2004, the value of residential land accounted for about 50 percent of the total market value of housing, up from 32 percent in 1984. An implication of our results is that housing is much more land intensive than it used to be, meaning that the future course of home prices--the average rate of appreciation and volatility--is likely to be determined even more by demand factors than was the case even ten or twenty years ago.}
+      \field{issn}{0094-1190}
+      \field{journaltitle}{Journal of urban economics}
+      \field{number}{1}
+      \field{title}{The price of residential land in large US cities}
+      \field{volume}{63}
+      \field{year}{2008}
+      \field{pages}{352\bibrangedash 384}
+      \range{pages}{33}
+      \keyw{Appreciation ; Construction industry ; Economics ; Housing ; Land use ; Metropolitan areas ; Prices ; Urban economics ; Value ; Volatilization}
     \endentry
     \entry{Ellickson2022}{article}{}{}
       \name{author}{1}{}{%
@@ -250,6 +388,46 @@
       \field{pages}{1831\bibrangedash}
       \range{pages}{-1}
       \keyw{Breach of contract ; Condominiums ; Discharge of contracts ; Interpretation and construction ; Judicial power ; Legislative power ; Political aspects ; Real covenants ; Zoning law}
+    \endentry
+    \entry{Fischel2015}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b1057e961a3cd31138af7091fb64e37b}{%
+           family={Fischel},
+           familyi={F\bibinitperiod},
+           given={William\bibnamedelima A.},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {Cambridge, Massachusetts}%
+      }
+      \list{publisher}{1}{%
+        {Lincoln Institute of Land Policy}%
+      }
+      \strng{namehash}{b1057e961a3cd31138af7091fb64e37b}
+      \strng{fullhash}{b1057e961a3cd31138af7091fb64e37b}
+      \strng{fullhashraw}{b1057e961a3cd31138af7091fb64e37b}
+      \strng{bibnamehash}{b1057e961a3cd31138af7091fb64e37b}
+      \strng{authorbibnamehash}{b1057e961a3cd31138af7091fb64e37b}
+      \strng{authornamehash}{b1057e961a3cd31138af7091fb64e37b}
+      \strng{authorfullhash}{b1057e961a3cd31138af7091fb64e37b}
+      \strng{authorfullhashraw}{b1057e961a3cd31138af7091fb64e37b}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This best-selling book describes how zoning has been overused by local communities to block new housing development in ways that exacerbate sprawl and social inequity. It lays out the history, motivation, structure, and impact of municipal zoning in the United States and offers more effective approaches for developers and public officials to consider when instituting new regulations.}
+      \field{booktitle}{Zoning rules! : the economics of land use regulation}
+      \field{edition}{1st ed.}
+      \field{isbn}{1-55844-329-0}
+      \field{title}{Zoning rules! : the economics of land use regulation}
+      \field{year}{2015}
+      \keyw{Land use -- Economic aspects ; Zoning -- Economic aspects}
     \endentry
     \entry{Glaeser2005}{article}{}{}
       \name{author}{3}{}{%
@@ -456,12 +634,12 @@
     \endentry
     \entry{Limehouse2012}{article}{}{}
       \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=d7f8755bf52a37c5e9e0e0f2740a692c}{%
+        {{un=2,uniquepart=given,hash=d7f8755bf52a37c5e9e0e0f2740a692c}{%
            family={Limehouse},
            familyi={L\bibinitperiod},
            given={Frank\bibnamedelima F},
            giveni={F\bibinitperiod\bibinitdelim F\bibinitperiod},
-           givenun=0}}%
+           givenun=2}}%
         {{un=0,uniquepart=base,hash=fa0326a03a132f04207f04e8c93c3ff7}{%
            family={McCormick},
            familyi={M\bibinitperiod},
@@ -492,6 +670,7 @@
       \strng{authornamehash}{1bbab6089c777c5eddbcdb8a69e9e92a}
       \strng{authorfullhash}{6b0619c17662d8c0723bcf9204321916}
       \strng{authorfullhashraw}{6b0619c17662d8c0723bcf9204321916}
+      \field{extraname}{1}
       \field{sortinit}{L}
       \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{extradatescope}{labelyear}
@@ -508,6 +687,104 @@
       \field{pages}{103\bibrangedash 120}
       \range{pages}{18}
       \keyw{Businesspeople ; Conservation easements ; Environmental quality ; Golf ; Golf courses ; Gross domestic product ; House construction ; Housing development ; Sales ; Statistics}
+    \endentry
+    \entry{Limehouse2010}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=2,uniquepart=given,hash=d7f8755bf52a37c5e9e0e0f2740a692c}{%
+           family={Limehouse},
+           familyi={L\bibinitperiod},
+           given={Frank\bibnamedelima F.},
+           giveni={F\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=16248998f72237ace1f5d8a91be6ecc4}{%
+           family={Melvin},
+           familyi={M\bibinitperiod},
+           given={Peter\bibnamedelima C.},
+           giveni={P\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fa0326a03a132f04207f04e8c93c3ff7}{%
+           family={McCormick},
+           familyi={M\bibinitperiod},
+           given={Robert\bibnamedelima E.},
+           giveni={R\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {Los Angeles, CA}%
+      }
+      \list{publisher}{1}{%
+        {SAGE Publications}%
+      }
+      \strng{namehash}{1bbab6089c777c5eddbcdb8a69e9e92a}
+      \strng{fullhash}{0c2641c3f7d03adbdcd61cb5cfbe0efe}
+      \strng{fullhashraw}{0c2641c3f7d03adbdcd61cb5cfbe0efe}
+      \strng{bibnamehash}{0c2641c3f7d03adbdcd61cb5cfbe0efe}
+      \strng{authorbibnamehash}{0c2641c3f7d03adbdcd61cb5cfbe0efe}
+      \strng{authornamehash}{1bbab6089c777c5eddbcdb8a69e9e92a}
+      \strng{authorfullhash}{0c2641c3f7d03adbdcd61cb5cfbe0efe}
+      \strng{authorfullhashraw}{0c2641c3f7d03adbdcd61cb5cfbe0efe}
+      \field{extraname}{2}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The analysis uses an exhaustive golf course database that contains over 100 golf course variables on more than 15,000 golf courses in the United States combined with data from the Audubon International Cooperative Sanctuary Program to examine the market setting of environmental certification on golf courses. Using the Rosen (1974) two-stage estimation technique, quality-adjusted structural demand and supply equations for golf are estimated. A standard hedonic pricing model shows a substantial price premium for environmentally certified Audubon International golf courses. Additional results suggest that the increase in marginal benefits of certification is approximately equal to the increase in marginal costs.}
+      \field{issn}{1527-0025}
+      \field{journaltitle}{Journal of sports economics}
+      \field{number}{3}
+      \field{title}{The Demand for Environmental Quality: An Application of Hedonic Pricing in Golf}
+      \field{volume}{11}
+      \field{year}{2010}
+      \field{pages}{261\bibrangedash 286}
+      \range{pages}{26}
+    \endentry
+    \entry{Rosen1974}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9ad40576acffeb7d769dc8b41f375d2b}{%
+           family={Rosen},
+           familyi={R\bibinitperiod},
+           given={Sherwin},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \list{location}{1}{%
+        {Chicago}%
+      }
+      \list{publisher}{1}{%
+        {The University of Chicago Press}%
+      }
+      \strng{namehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{fullhash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{fullhashraw}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{bibnamehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authorbibnamehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authornamehash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authorfullhash}{9ad40576acffeb7d769dc8b41f375d2b}
+      \strng{authorfullhashraw}{9ad40576acffeb7d769dc8b41f375d2b}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A CLASS OF DIFFERENTIATED PRODUCTS IS COMPLETELY DESCRIBED BY A VECTOR OF OBJECTIVELY MEASURED CHARACTERISTICS. OBSERVED PRODUCT PRICES AND THE SPECIFIC AMOUNTS OF CHARACTERISTICS ASSOCIATED WITH EACH GOOD DEFINE A SET OF IMPLICIT OR 'HEDONIC' PRICES. A THEORY OF HEDONIC PRICES IS FORMULATED AS A PROBLEM IN THE ECONOMICS OF SPATIAL EQUILIBRIUM IN WHICH THE ENTIRE SET OF IMPLICIT PRICES GUIDES BOTH CONSUMER AND PRODUCER LOCATIONAL MEANING AND NATURE OF MARKET EQUILIBRIUM, ARE ANALYZED. EMPIRICAL IMPLICATIONS FOR HEDONIC PRICE REGRESSIONS AND INDEX NUMBER CONSTRUCTION ARE POINTED OUT.}
+      \field{issn}{0022-3808}
+      \field{journaltitle}{The Journal of political economy}
+      \field{number}{1}
+      \field{title}{Hedonic Prices and Implicit Markets: Product Differentiation in Pure Competition}
+      \field{volume}{82}
+      \field{year}{1974}
+      \field{pages}{34\bibrangedash 55}
+      \range{pages}{22}
+      \keyw{Differentiation ; Economics ; Equilibrium ; Equipment and supplies ; Markets ; Microeconomics ; Price indexes ; Prices ; Pricing ; Product differentiation}
     \endentry
     \entry{Rubin1987}{book}{}{}
       \name{author}{1}{}{%

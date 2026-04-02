@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.1.22)  31 MAR 2026 14:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.1.22)  31 MAR 2026 14:55
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -694,34 +694,34 @@ Overfull \hbox (5.26787pt too wide) in paragraph at lines 89--90
 []\T1/cmr/m/n/10 To an-swer this ques-tion, this study con-structs a national-level spa-tial dataset in-te-grat-ing golf course bound-aries
  []
 
-[2] [3] [4] [5] [6] [7] [8] [9]
-Overfull \hbox (10.29082pt too wide) in paragraph at lines 153--153
+[2] [3] [4] [5] [6] [7] [8] [9] [10]
+Overfull \hbox (10.29082pt too wide) in paragraph at lines 170--170
 [][]\T1/cmr/m/n/10 Buuren, Stef van (2018). \T1/cmr/m/it/10 Flex-i-ble im-pu-ta-tion of miss-ing data\T1/cmr/m/n/10 . eng. Sec-ond edi-tion. In-ter-na-tional and com-par-a-tive
  []
 
-[10] [11] (Golf Courses.aux)
+[11] [12] (Golf Courses.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-29>
  ***********
 Package rerunfilecheck Info: File `"Golf Courses".out' has not changed.
-(rerunfilecheck)             Checksum: E866E708983CDD05E75CD7EC125BDD5C;1077.
+(rerunfilecheck)             Checksum: B736CEF98D7E70F942C0D20785E1F699;2151.
 Package logreq Info: Writing requests to '"Golf Courses".run.xml'.
 \openout1 = `"Golf Courses.run.xml"'.
 
  ) 
 Here is how much of TeX's memory you used:
- 21236 strings out of 467871
- 372488 string characters out of 5428437
- 1219634 words of memory out of 5000000
- 49856 multiletter control sequences out of 15000+600000
+ 21296 strings out of 467871
+ 374433 string characters out of 5428437
+ 1222070 words of memory out of 5000000
+ 49905 multiletter control sequences out of 15000+600000
  639385 words of font info for 63 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  63i,5n,67p,1573b,1777s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm0900.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti0900.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm2074.pk><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on "Golf Courses.pdf" (11 pages, 187197 bytes).
+Output written on "Golf Courses.pdf" (12 pages, 209633 bytes).
 PDF statistics:
- 538 PDF objects out of 1000 (max. 8388607)
- 35 named destinations out of 1000 (max. 500000)
- 65 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 614 PDF objects out of 1000 (max. 8388607)
+ 46 named destinations out of 1000 (max. 500000)
+ 97 words of extra memory for PDF output out of 10000 (max. 10000000)
 
