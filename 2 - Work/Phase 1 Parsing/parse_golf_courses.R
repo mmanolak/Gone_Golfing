@@ -3,11 +3,27 @@ library(tidyr)
 library(stringr)
 library(readr)
 
-# Create output folder
-dir.create("Phase 1 Parsing", showWarnings = FALSE)
+# Determine robust paths based on current working directory
+if (file.exists("Golf Courses-USA.csv")) {
+  input_path <- "Golf Courses-USA.csv"
+  output_dir <- "Phase 1 Parsing"
+} else if (file.exists("../Golf Courses-USA.csv")) {
+  input_path <- "../Golf Courses-USA.csv"
+  output_dir <- "."
+} else if (file.exists("2 - Work/Golf Courses-USA.csv")) {
+  input_path <- "2 - Work/Golf Courses-USA.csv"
+  output_dir <- "2 - Work/Phase 1 Parsing"
+} else {
+  stop("Cannot find Golf Courses-USA.csv. Please ensure your working directory is set correctly.")
+}
+
+# Create output folder if it doesn't exist
+if (output_dir != ".") {
+  dir.create(output_dir, showWarnings = FALSE)
+}
 
 # 1. Data Ingestion & Regex Parsing
-raw_data <- read_csv("Golf Courses-USA.csv", col_names = c("Longitude", "Latitude", "Name_State", "Details"), show_col_types = FALSE)
+raw_data <- read_csv(input_path, col_names = c("Longitude", "Latitude", "Name_State", "Details"), show_col_types = FALSE)
 original_n <- nrow(raw_data)
 
 parsed_data <- raw_data %>%
@@ -83,4 +99,6 @@ for(i in 1:nrow(head_data)) {
 }
 
 # 3. Output Generation: Save cleaned dataset
-write_csv(cleaned_data, "Phase 1 Parsing/Phase1_Parsed_Golf_Courses.csv")
+output_file <- file.path(output_dir, "Phase1_Parsed_Golf_Courses.csv")
+write_csv(cleaned_data, output_file)
+cat(sprintf("\nSuccess: Cleaned dataset saved to '%s'\n", output_file))
