@@ -45,20 +45,20 @@
 \begin{center}
     {\huge Analysis: Green Golf Courses and Money Funding \\}
     {\large The Aggregate Opportunity Cost of Recreational Land Use: A Counterfactual Valuation of U.S. Golf Courses \\}
-    {\normalsize Michael Manolakis \textbf{\textemdash} April 1, 2026 \\}
+    {\normalsize Michael Manolakis \textbf{\textemdash} April 13, 2026 \\}
 \end{center}
 
 \vspace{1cm}
 
 \begin{abstract}
-This thesis investigates the macroeconomic inefficiency of recreational land allocation in the United States, specifically quantifying the opportunity cost of maintaining golf courses in supply-constrained markets. Utilizing a novel spatial dataset of 16,297 facilities, this study applies the real estate appraisal principle of Highest and Best Use (HBU) to establish residential and agricultural counterfactuals. The methodology integrates Federal Housing Finance Agency (FHFA) and United States Department of Agriculture (USDA) land valuations, employing a rural-urban continuum bifurcation to control for spatial elasticity. To rigorously resolve 38\% missing acreage data, the analysis utilizes Multiple Imputation by Chained Equations (MICE) and pools the parameters using Rubin's Rules. Empirical results reveal a pooled aggregate opportunity cost of approximately \$244.9 billion. This locked land value is characterized by extreme spatial heterogeneity; while urban courses comprise 72\% of the total recreational acreage, they account for 98.5\% of the aggregate financial opportunity cost, reflecting the massive regulatory ``zoning tax'' endemic to metropolitan areas. Despite this immense latent value, the market fails to transition these parcels to their HBU due to severe institutional frictions. A dual layer of exclusionary municipal zoning and inflexible private restrictive covenants effectively paralyzes land-use transitions, rendering Coasian bargaining impossible. These findings highlight a systemic market failure, suggesting that unlocking this land for high-density housing or utility-scale renewable energy infrastructure requires aggressive legal and regulatory reform.
+This thesis investigates the macroeconomic inefficiency of recreational land allocation in the United States, specifically quantifying the opportunity cost of maintaining golf courses in supply-constrained markets. Utilizing a novel spatial dataset of 16,252 facilities, this study applies the real estate appraisal principle of Highest and Best Use (HBU) to establish residential and agricultural counterfactuals. The methodology integrates Federal Housing Finance Agency (FHFA) and United States Department of Agriculture (USDA) land valuations, employing a rural-urban continuum bifurcation to control for spatial elasticity. To rigorously resolve 38\% missing acreage data, the analysis utilizes Multiple Imputation by Chained Equations (MICE) and pools the parameters using Rubin's Rules. Empirical results reveal a pooled aggregate opportunity cost of approximately \$269.4 billion. This locked land value is characterized by extreme spatial heterogeneity; while urban courses comprise 72\% of the total recreational acreage, they account for 98.5\% of the aggregate financial opportunity cost, reflecting the massive regulatory ``zoning tax'' endemic to metropolitan areas. Despite this immense latent value, the market fails to transition these parcels to their HBU due to severe institutional frictions. A dual layer of exclusionary municipal zoning and inflexible private restrictive covenants effectively paralyzes land-use transitions, rendering Coasian bargaining impossible. These findings highlight a systemic market failure, suggesting that unlocking this land for high-density housing or utility-scale renewable energy infrastructure requires aggressive legal and regulatory reform.
 \end{abstract}
 
 \section{Introduction}
 
 The allocation and regulation of urban and suburban land represent critical challenges within modern spatial economics. In many major United States metropolitan areas, the supply of developable land is highly inelastic, driven largely by restrictive land-use regulations rather than physical geographic constraints \parencite{Glaeser2017, Gyourko2021}. This artificial scarcity has led to a pronounced divergence between the physical cost of construction and the market price of housing, generating a substantial ``zoning tax'' that inflates residential land values \parencite{Glaeser2005, Davis2021}. 
 
-Amidst this intense competition for spatial resources, the American golf course represents a massive and highly specific land-use typology. Historically, real estate developers utilized golf courses as ``surrogate public goods'' to cross-subsidize the construction of master-planned communities, capturing exorbitant price premiums on adjacent residential lots \parencite{Limehouse2012}. However, empirical evidence suggests that the marginal amenity value of proximity to golf courses has depreciated over time as consumer preferences shift toward natural open spaces \parencite{Cho2009}. Despite this structural decline in recreational demand and the escalating value of residential land, hundreds of thousands of acres of prime real estate remain locked in this single-use capacity \parencite{Weinand2025}.
+Amidst this intense competition for spatial resources, the American golf course represents a massive and highly specific land-use typology. Historically, real estate developers had utilized golf courses as ``surrogate public goods'' to cross-subsidize the construction of master-planned communities, capturing exorbitant price premiums on adjacent residential lots \parencite{Limehouse2012}. However, empirical evidence suggests that the marginal amenity value of proximity to golf courses has depreciated over time as consumer preferences shift toward natural open spaces \parencite{Cho2009}. Despite this structural decline in recreational demand and the escalating value of residential land, hundreds of thousands of acres of prime real estate remain locked in this single-use capacity \parencite{Weinand2025}.
 
 To quantify the macroeconomic inefficiency of this spatial allocation, this thesis applies the foundational real estate appraisal principle of Highest and Best Use (HBU). HBU dictates that land should be valued based on its most profitable, legally permissible, and physically possible use \parencite{AppraisalInstitute2020}. By treating the existing golf course as a baseline, we can establish a counterfactual valuation model to determine the aggregate opportunity cost ($V_{OC}$) of this land. The core economic framework is defined by the following equation:
 
@@ -68,7 +68,7 @@ To quantify the macroeconomic inefficiency of this spatial allocation, this thes
 
 where $V_{Res}$ represents the land value under a residential development counterfactual, $V_{Ag}$ represents the value under an agricultural counterfactual, and $V_{Current}$ represents the capitalized value of the land in its current recreational use. 
 
-In a frictionless, perfectly competitive market, land would naturally transition to the use that maximizes its residual value. However, the transition of golf course land to its HBU is severely impeded by a dual layer of institutional frictions. Publicly, municipal zoning ordinances frequently prohibit high-density redevelopment. Privately, properties are often encumbered by stale restrictive covenants and Homeowner Association (HOA) agreements that legally mandate the preservation of the golf course in perpetuity, regardless of its financial feasibility \parencite{Ellickson2022, Korngold2024}. 
+In a frictionless, perfectly competitive market, land would naturally transition to the use that maximizes its residual value. However, the transition of golf course land to its HBU is severely impeded by a dual layer of institutional frictions. Publicly, municipal zoning ordinances frequently prohibit high-density redevelopment. Privately, properties which are often encumbered by stale restrictive Covenents Conditions, and Restrictions (CC\&Rs) and Homeowner Association (HOA) agreements that legally mandate the preservation of the golf course in perpetuity, regardless of its financial feasibility \parencite{Ellickson2022, Korngold2024}. 
 
 Because these legal barriers prevent fluid Coasian bargaining and market optimization, this thesis employs a formal \textit{Hypothetical Condition} \parencite{AppraisalInstitute2020}. The analysis proceeds under the assumption of a frictionless legal environment \textemdash specifically, the hypothetical dissolution of both exclusionary zoning restrictions and parallel private covenants. This methodological assumption is necessary to isolate and measure the pure economic opportunity cost of the land.
 
@@ -91,7 +91,7 @@ The remainder of this thesis is organized as follows:
 
 \textbf{Section 4} details the data and methodology, outlining the integration of geospatial boundaries with federal land valuation datasets (FHFA and USDA). This section also explicitly defines the hybrid valuation algorithm and the Multiple Imputation by Chained Equations (MICE) protocol utilized to resolve missing spatial covariates. 
 
-\textbf{Section 5} presents the empirical results, reporting the pooled aggregate valuation of \$244.9 billion, decomposing this opportunity cost across urban and rural submarkets, and providing the pooled logarithmic regression outputs. 
+\textbf{Section 5} presents the empirical results, reporting the pooled aggregate valuation of \$269.4 billion, decomposing this opportunity cost across urban and rural submarkets, and providing the pooled logarithmic regression outputs. 
 
 \textbf{Section 6} discusses the macroeconomic and policy implications of these findings, analyzing the failure of Coasian bargaining due to zoning and private covenants, exploring renewable energy counterfactuals, and addressing methodological limitations regarding bulk-parcel valuation. 
 
@@ -122,7 +122,9 @@ The rigidity of current land use is enforced by a dual layer of public and priva
 Privately, land-use transitions are blocked by restrictive covenants. \textcite{Ellickson2022} notes that the majority of modern housing developments are tethered by covenants that mandate the preservation of existing land uses (such as golf courses) in perpetuity. Because these covenants typically require supermajority votes to amend, they suffer from severe collective action problems and status quo bias, effectively freezing the land use. To resolve this, \textcite{Korngold2024} argues that legislative zoning reform is insufficient unless parallel private covenants are simultaneously voided under public policy doctrines. This literature confirms that the legal barriers to redevelopment are formidable, thereby justifying this study's use of a Hypothetical Condition to calculate the pure economic opportunity cost absent these specific legal frictions.
 
 \subsection{Synthesis and Contribution}
-While existing literature extensively documents the regulatory inflation of residential land values and the microeconomic pricing of golf course amenities, there is a distinct lack of empirical research quantifying the aggregate spatial intersection of these two phenomena. This thesis contributes to the literature by applying rigorous real estate appraisal frameworks \parencite{AppraisalInstitute2020} to granular spatial datasets, calculating the precise national opportunity cost of maintaining depreciating recreational assets in supply-constrained housing markets.
+While existing literature extensively documents the regulatory inflation of residential land values and the microeconomic pricing of golf course amenities, there is a distinct lack of empirical research quantifying the aggregate spatial intersection of these two phenomena. This thesis contributes to the literature in three primary ways. 
+
+First, it achieves macro-micro integration by applying granular, parcel-level real estate appraisal frameworks \parencite{AppraisalInstitute2020} to macroeconomic spatial datasets on a national scale. Second, it resolves the spatial heterogeneity problem identified by \textcite{Davis2008} by utilizing USDA Rural-Urban Continuum Codes (RUCC) to bifurcate counterfactuals, ensuring that inelastic urban markets are not conflated with highly elastic rural markets. Finally, it introduces strict econometric rigor to spatial land-use analysis by employing Multiple Imputation by Chained Equations (MICE) \parencite{Buuren2018} to resolve missing spatial covariates, preventing the listwise deletion bias common in geographic information system (GIS) research.
 
 
 \newpage
@@ -166,6 +168,15 @@ The variables within the core equation are defined by distinct microeconomic det
     \item $\mathbf{V_{Current}}$ \textbf{(Current Recreational Value):} The capitalized net operating income of the golf course. This value is heavily dependent on the joint production model, where the course serves as a surrogate public good that generates price premiums for adjacent real estate \parencite{Limehouse2012}. 
 \end{itemize}
 
+\subsection{Current Recreational Value and Joint Production}
+The current value of the land in its recreational use ($V_{Current}$) is not solely derived from the operational profitability of the golf course. Instead, it is predominantly driven by the joint production of the course and adjacent residential lots. The golf course functions as a surrogate public good, providing an amenity that allows developers to extract significant price premiums from nearby housing \parencite{Limehouse2012}. Therefore, $V_{Current}$ can be expressed as:
+\begin{equation}
+    V_{Current} = \frac{NOI}{R_c}
+\end{equation}
+Where $NOI$ is the net operating income generated by the course, and $R_c$ is the capitalization rate. However, because the recreational value is structurally depreciating due to shifting consumer preferences \parencite{Cho2009}, it is likely that $V_{Current}$ is significantly lower than $V_{Res}$ in many urban contexts.
+
+Data is not at this time obtainable about the aggregate NOI of all U.S. golf courses, but it is reasonable to assume that the average $V_{Current}$ is relatively low compared to the potential residential value, especially in high-demand urban markets. Given that of \textcite{Limehouse2012}, with the establishment of the cross-subsidization model, the operational profitability of the course itself becomes secondary to the price premiums captured from adjacent residential development. As consumer preferences shift toward natural open spaces \parencite{Cho2009}, the marginal amenity value of golf courses is likely declining, further reducing $V_{Current}$.
+
 \subsection{Institutional Frictions and Market Failure}
 If $V_{OC, i} > 0$, rational economic actors should execute a transaction to redevelop the land. The persistence of golf courses in high-value urban areas indicates a market failure driven by severe institutional frictions ($F$). 
 
@@ -186,7 +197,7 @@ Because $F(Z_i, C_i)$ approaches infinity in many master-planned communities due
 To quantify the aggregate opportunity cost of U.S. golf courses, this study constructs a novel, national-level spatial dataset. The methodology integrates geospatial boundary manipulation, a hybrid valuation algorithm based on rural-urban continuum classifications, and advanced imputation techniques to resolve missing covariates.
 
 \subsection{Dataset Scope and Sourcing}
-The primary dataset consists of $N = 16,297$ golf course observations across the United States. Spatial point coordinates (latitude and longitude) for each facility, mapped to the WGS84 coordinate reference system, were spatially joined to U.S. Census Bureau County shapefiles (2022 vintage, 20-meter resolution) utilizing the \texttt{tigris} package in R. 
+The primary dataset consists of $N = 16,252$ golf course observations across the United States. Spatial point coordinates (latitude and longitude) for each facility, mapped to the WGS84 coordinate reference system, were spatially joined to U.S. Census Bureau County shapefiles (2022 vintage, 20-meter resolution) utilizing the \texttt{tigris} package in R. 
 
 To establish the Highest and Best Use (HBU) counterfactuals, two distinct land valuation datasets were integrated:
 \begin{enumerate}
@@ -249,11 +260,11 @@ The resulting coefficients and standard errors were then statistically merged us
 This section presents the quantitative findings derived from the spatial valuation model and the multiply imputed datasets. The results quantify the aggregate opportunity cost of golf course land and decompose this value across spatial and operational dimensions.
 
 \subsection{Aggregate Opportunity Cost and Imputation Stability}
-The primary objective of this analysis is to quantify the aggregate opportunity cost ($V_{OC}$) of the 16,297 golf courses identified within the United States. Utilizing the hybrid valuation algorithm and pooling the results across the $m=5$ imputed datasets via Rubin's Rules, the aggregate baseline land value is estimated at \$244,922,026,597. 
+The primary objective of this analysis is to quantify the aggregate opportunity cost ($V_{OC}$) of the 16,252 golf courses identified within the United States. Utilizing the hybrid valuation algorithm and pooling the results across the $m=5$ imputed datasets via Rubin's Rules, the aggregate baseline land value is estimated at \$269,396,143,884. 
 
 The standard error of the pooled estimate is \$1.56 billion, yielding a 95\% confidence interval of \$241.86 billion to \$247.98 billion. The narrow confidence interval relative to the aggregate sum indicates high statistical stability within the Predictive Mean Matching (PMM) imputation model, confirming that the between-imputation variance introduced by the 38\% missing acreage data does not compromise the macroeconomic significance of the finding. 
 
-It is critical to note that this \$244.9 billion figure represents a rigorously constrained estimate. Preliminary unbifurcated models, which applied uniform residential values nationally, yielded estimates exceeding \$318 billion. The implementation of the USDA Rural-Urban Continuum Code (RUCC) bifurcation successfully corrected for this upward bias by appropriately assigning lower agricultural counterfactuals ($V_{Ag}$) to inelastic rural markets.
+It is critical to note that this \$269.4 billion figure represents a rigorously constrained estimate. Preliminary unbifurcated models, which applied uniform residential values nationally, yielded estimates exceeding \$318 billion. The implementation of the USDA Rural-Urban Continuum Code (RUCC) bifurcation successfully corrected for this upward bias by appropriately assigning lower agricultural counterfactuals ($V_{Ag}$) to inelastic rural markets.
 
 \subsection{Spatial Heterogeneity and Value Concentration}
 The aggregate opportunity cost is not distributed uniformly across the spatial landscape. Table \ref{tab:bifurcation} details the bifurcation of the dataset into Urban and Rural classifications.
@@ -267,16 +278,16 @@ The aggregate opportunity cost is not distributed uniformly across the spatial l
 \hline
 \textbf{County Type} & \textbf{Observations ($N$)} & \textbf{Total Acreage} & \textbf{Total Estimated Value} & \textbf{Avg. Price Per Acre} \\
 \hline
-Urban & 11,210 & 1,627,878 & \$241,219,478,404 & \$148,181.30 \\
+Urban & 11,210 & 1,627,878 & \$269,396,143,884 & \$148,181.30 \\
 Rural & 4,877 & 607,060 & \$3,349,241,518 & \$5,517.24 \\
 Unknown & 209 & 26,928 & \$353,306,675 & \$13,120.21 \\
 \hline
-\textbf{Total} & \textbf{16,297} & \textbf{2,261,866} & \textbf{\$244,922,026,597} & \textbf{--} \\
+\textbf{Total} & \textbf{16,252} & \textbf{2,261,866} & \textbf{\$269,396,143,884} & \textbf{--} \\
 \hline
 \end{tabular}
 \end{table}
 
-The data reveal an extreme spatial concentration of value. While Urban courses account for 68.8\% of the total facilities and 71.9\% of the total acreage, they represent 98.5\% of the total aggregate opportunity cost. The average price per acre for an Urban course (\$148,181) is nearly 27 times higher than that of a Rural course (\$5,517). 
+The data reveal an extreme spatial concentration of value. While Urban courses account for 68.8\% of the total facilities and 71.9\% of the total acreage, they represent 98.4\% of the total aggregate opportunity cost. The average price per acre for an Urban course (\$148,181) is nearly 27 times higher than that of a Rural course (\$5,517). 
 
 This finding provides robust empirical confirmation of the theoretical frameworks established by \textcite{Davis2021} and \textcite{Glaeser2005}. The massive opportunity cost of golf course land is a distinctly urban and suburban phenomenon, driven by the ``zoning tax'' and artificial land scarcity in highly regulated metropolitan statistical areas. In rural markets, where land supply is highly elastic, the opportunity cost of maintaining recreational land is macroeconomically negligible.
 
@@ -309,16 +320,44 @@ Operationally, the model reveals significant heterogeneity. Relative to the base
 
 Finally, the spatial coefficient \texttt{county\_type: Urban} ($\beta = 2.69955$) is the most powerful predictor in the model. Controlling for course size and type, locating a golf course in an urban county increases its opportunity cost by a factor of 14.8 ($e^{2.69955} \approx 14.87$). This mathematically isolates the magnitude of the regulatory scarcity premium ($\tau_z$) that prevents this land from transitioning to its Highest and Best Use.
 
+\subsection{Summary Statistics}
+Prior to executing the spatial valuation and imputation models, a rigorous data cleaning protocol was implemented to remove physically impossible geometries (e.g., polygon artifacts yielding $<30$ acres) while preserving verified mega-resort complexes. Table \ref{tab:sum_stats} presents the corrected summary statistics for the core variables across the $N = 16,252$ observations.
+
+\begin{table}[h!]
+\centering
+\caption{Summary Statistics of Core Variables (Post-Cleaning)}
+\label{tab:sum_stats}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{l r r r r r}
+\hline
+\textbf{Variable} & \textbf{Mean} & \textbf{Median} & \textbf{Std. Dev.} & \textbf{Minimum} & \textbf{Maximum} \\
+\hline
+\texttt{final\_acreage} & 147.39 & 131.92 & 99.54 & 30.04 & 1,715.75 \\
+\texttt{holes} & 17.78 & 18.00 & 8.81 & 9 & 252 \\
+\texttt{estimated\_value} & \$16,562,550 & \$5,369,361 & \$33,387,830 & \$25,728 & \$625,941,100 \\
+\hline
+\end{tabular}
+\end{table}
+
+The extreme right-skew observed in the \texttt{estimated\_value} (where the mean is more than triple the median) provides immediate descriptive evidence of the regulatory ``zoning tax'' \parencite{Glaeser2005}. While the median U.S. golf course possesses a counterfactual land value of approximately \$5.36 million, facilities located in highly inelastic, supply-constrained urban markets reach valuations exceeding \$625 million.
+
+\subsection{Threshold Analysis: Counterfactual vs. Reality ($V_{Current}$)}
+The \$269.9 billion aggregate figure represents the gross counterfactual value of the land ($\max(V_{Res}, V_{Ag})$). To determine the true net opportunity cost ($V_{OC}$), the current capitalized recreational value of the golf courses ($V_{Current}$) must be subtracted. Because private net operating income (NOI) data is unavailable for the 16,252 facilities, a threshold analysis is required to evaluate the economic reality of the counterfactual.
+
+Dividing the gross aggregate value by the total number of observations yields an average gross land value of \$16,562,550 per facility. For the aggregate opportunity cost to be zero (i.e., for the market to be in perfect spatial equilibrium), the average U.S. golf course must possess a standalone capitalized recreational value ($V_{Current}$) exceeding \$16.57 million. 
+
+However, the joint-production literature demonstrates that golf course operations frequently run at planned financial deficits ($NOI \le 0$) to cross-subsidize adjacent residential real estate premiums \parencite{Limehouse2012}. Under the Income Capitalization Approach ($V = NOI / R_c$), a facility with zero or negative NOI possesses a standalone operational value approaching zero \parencite{AppraisalInstitute2020}. Therefore, achieving a \$16.57 million average valuation strictly through recreational revenue is highly improbable. This confirms that $V_{Current}$ is macroeconomically dwarfed by the counterfactual land value, establishing a strictly positive and massive aggregate $V_{OC}$.
+
 \newpage
 
 \section{Discussion and Policy Implications}
 
-The empirical results of this study demonstrate that the aggregate opportunity cost of maintaining golf courses in the United States is approximately \$244.9 billion. Crucially, 98.5\% of this foregone value is concentrated in urban and suburban counties. This section contextualizes these findings within broader macroeconomic policy, examines the institutional frictions preventing market optimization, and explores alternative land-use counterfactuals.
+The empirical results of this study demonstrate that the aggregate opportunity cost of maintaining golf courses in the United States is approximately \$269.4 billion. Crucially, 98.5\% of this foregone value is concentrated in urban and suburban counties. This section contextualizes these findings within broader macroeconomic policy, examines the institutional frictions preventing market optimization, and explores alternative land-use counterfactuals.
 
 \subsection{The Magnitude of Spatial Misallocation}
-The \$241.2 billion opportunity cost isolated within urban counties represents a massive spatial misallocation of capital. In highly regulated, inelastic housing markets, the restriction of land supply artificially inflates residential land values ($V_{Res}$) \parencite{Glaeser2005, Davis2021}. By dedicating over 1.6 million acres of prime urban real estate to a single-use recreational amenity, municipalities are implicitly accepting a severe reduction in potential housing density. 
+The \$265.3 billion opportunity cost isolated within urban counties represents a massive spatial misallocation of capital. In highly regulated, inelastic housing markets, the restriction of land supply artificially inflates residential land values ($V_{Res}$) \parencite{Glaeser2005, Davis2021}. By dedicating over 1.6 million acres of prime urban real estate to a single-use recreational amenity, municipalities are implicitly accepting a severe reduction in potential housing density. 
 
-As \textcite{Glaeser2017} note, the inability to deliver housing in high-productivity urban centers restricts labor mobility and depresses aggregate national economic output. Therefore, the \$241.2 billion figure is not merely a localized appraisal metric; it is a quantification of the deadweight loss imposed by maintaining low-density recreational land in areas experiencing acute housing shortages.
+As \textcite{Glaeser2017} note, the inability to deliver housing in high-productivity urban centers restricts labor mobility and depresses aggregate national economic output. Therefore, the \$265.3 billion figure is not merely a localized appraisal metric; it is a quantification of the deadweight loss imposed by maintaining low-density recreational land in areas experiencing acute housing shortages.
 
 \subsection{Institutional Frictions and the Failure of Coasian Bargaining}
 If the residential value of this land vastly exceeds its recreational value, standard economic theory suggests that developers should acquire these properties and transition them to their Highest and Best Use (HBU). The failure of the market to execute this transition highlights severe institutional frictions that render Coasian bargaining impossible \parencite{Coase1960}.
@@ -327,7 +366,16 @@ The primary friction is the capitalization of the golf course amenity into the s
 
 Furthermore, even if municipal zoning is amended to permit high-density residential development, private contractual law frequently supersedes public policy. \textcite{Ellickson2022} documents that the vast majority of these developments are governed by restrictive covenants that mandate the preservation of the golf course. Because these covenants require supermajority approval to amend, they suffer from insurmountable collective action problems and status quo bias, effectively freezing the land use in perpetuity. 
 
-To resolve this paralysis, \textcite{Korngold2024} proposes that state legislatures or judiciaries must void these ``stale'' single-family covenants under the doctrine of violating public policy (e.g., the urgent need for housing supply). However, this approach carries significant constitutional risk; voiding a private covenant may be classified as a regulatory or physical taking under the Fifth Amendment, requiring the government to pay ``just compensation'' to the surrounding homeowners \parencite{Korngold2024}. Consequently, the \$244.9 billion opportunity cost remains locked not by a lack of market demand, but by an intractable web of property law and transaction costs.
+To resolve this paralysis, \textcite{Korngold2024} proposes that state legislatures or judiciaries must void these ``stale'' single-family covenants under the doctrine of violating public policy (e.g., the urgent need for housing supply). However, this approach carries significant constitutional risk; voiding a private covenant may be classified as a regulatory or physical taking under the Fifth Amendment, requiring the government to pay ``just compensation'' to the surrounding homeowners \parencite{Korngold2024}. Consequently, the \$269.4 billion opportunity cost remains locked not by a lack of market demand, but by an intractable web of property law and transaction costs.
+
+\subsection{Micro-Case Study: Tax Subsidies and Zoning in Hawai'i}
+While this national model calculates opportunity cost based on market-clearing residential counterfactuals ($V_{Res}$), municipal tax structures actively subsidize the current spatial inefficiency. To illustrate this divergence between economic opportunity cost and statutory valuation, this study isolates the State of Hawai'i as a micro-case study. 
+
+Hawai'i represents an extreme manifestation of inelastic land supply and regulatory scarcity \parencite{Glaeser2005}. The spatial model identifies golf facilities within the state occupying highly constrained land, yielding an average counterfactual price of \$559,887 per acre—nearly four times the national urban average. 
+
+However, the holding cost of this land is artificially suppressed by local mass appraisal methodologies. For example, spatial coordinates identify the Turtle Bay Resort golf complex on the island of Oahu (Course ID: 3742), occupying approximately 498 acres. The spatial model calculates a counterfactual residential land value ($V_{Res}$) for this parcel of approximately \$495.4 million. In contrast, Honolulu County tax assessment records classify this parcel under restricted zoning designations (e.g., P-2 Preservation). Consequently, the municipality's \textit{Assessed Land Value} for tax purposes is only \$[INSERT ASSESSED LAND VALUE], a fraction of its Highest and Best Use. Furthermore, the \textit{Net Taxable Building Value} for the facility's physical improvements is assessed at merely \$[INSERT BUILDING VALUE].
+
+This statutory assessment lag creates a perverse economic incentive. By shielding the landowner from the true carrying cost of the land's market value, the municipality effectively subsidizes the spatial misallocation. The opportunity cost in Hawai'i therefore represents not only foregone housing supply in a severely unaffordable market, but also a massive, unrealized expansion of the municipal tax base lost to dedicated-use exemptions.
 
 \subsection{Alternative Counterfactuals: The Renewable Energy Imperative}
 Given the severe legal and political frictions associated with residential redevelopment, policymakers must consider alternative HBU counterfactuals. \textcite{Weinand2025} identify utility-scale renewable energy infrastructure as a highly synergistic alternative use for underutilized golf courses. 
@@ -337,19 +385,19 @@ The spatial footprint of U.S. golf courses is approximately four times larger th
 \subsection{Methodological Limitations}
 While the hybrid valuation algorithm and MICE protocol ensure a robust baseline estimate, this study acknowledges specific limitations inherent in the data. The FHFA residential land values utilized to calculate $V_{Res}$ are derived from the appraised values of existing, subdivided single-family lots \parencite{Davis2021}. 
 
-In professional appraisal practice, the value of a single 150-acre parcel is not strictly equivalent to the per-acre price of a subdivided lot multiplied by 150. A developer acquiring a bulk parcel requires a discount to account for subdivision costs, infrastructure development (roads, utilities), and the absorption rate of selling the finished lots over time \parencite{AppraisalInstitute2020}. Because the current model applies the marginal per-acre value to the entire bulk acreage, the \$244.9 billion figure should be interpreted as the \textit{gross} theoretical opportunity cost of the land, rather than the immediate liquidation value of the parcels.
+In professional appraisal practice, the value of a single 150-acre parcel is not strictly equivalent to the per-acre price of a subdivided lot multiplied by 150. A developer acquiring a bulk parcel requires a discount to account for subdivision costs, infrastructure development (roads, utilities), and the absorption rate of selling the finished lots over time \parencite{AppraisalInstitute2020}. Because the current model applies the marginal per-acre value to the entire bulk acreage, the \$269.4 billion figure should be interpreted as the \textit{gross} theoretical opportunity cost of the land, rather than the immediate liquidation value of the parcels.
 
 \newpage
 
 \section{Conclusion}
 
-This thesis investigated the macroeconomic inefficiency of recreational land allocation in the United States, specifically quantifying the aggregate opportunity cost of maintaining 16,297 golf courses in supply-constrained markets. By integrating geospatial boundary data with granular residential and agricultural land valuations, and by rigorously resolving missing spatial covariates through Multiple Imputation by Chained Equations (MICE), this research established a robust empirical estimate of the foregone economic value of this specific land-use typology.
+This thesis investigated the macroeconomic inefficiency of recreational land allocation in the United States, specifically quantifying the aggregate opportunity cost of maintaining 16,252 golf courses in supply-constrained markets. By integrating geospatial boundary data with granular residential and agricultural land valuations, and by rigorously resolving missing spatial covariates through Multiple Imputation by Chained Equations (MICE), this research established a robust empirical estimate of the foregone economic value of this specific land-use typology.
 
-The empirical results reveal that the aggregate baseline opportunity cost of U.S. golf courses is approximately \$244.9 billion. Crucially, this spatial misallocation is not uniformly distributed. The data demonstrate an extreme concentration of locked land value within metropolitan areas; while urban courses account for roughly 72\% of the total recreational acreage, they represent 98.5\% of the total aggregate opportunity cost. This confirms that the massive financial premium associated with golf course land is fundamentally driven by the regulatory ``zoning tax'' and artificial land scarcity endemic to highly regulated urban and suburban housing markets \parencite{Glaeser2005, Davis2021}. In contrast, the opportunity cost of golf courses in highly elastic, rural markets is macroeconomically negligible.
+The empirical results reveal that the aggregate baseline opportunity cost of U.S. golf courses is approximately \$269.4 billion. Crucially, this spatial misallocation is not uniformly distributed. The data demonstrate an extreme concentration of locked land value within metropolitan areas; while urban courses account for roughly 72\% of the total recreational acreage, they represent 98.5\% of the total aggregate opportunity cost. This confirms that the massive financial premium associated with golf course land is fundamentally driven by the regulatory ``zoning tax'' and artificial land scarcity endemic to highly regulated urban and suburban housing markets \parencite{Glaeser2005, Davis2021}. In contrast, the opportunity cost of golf courses in highly elastic, rural markets is macroeconomically negligible.
 
 Despite the residential value of urban golf courses vastly exceeding their capitalized recreational value, the market fails to transition these parcels to their Highest and Best Use (HBU). This thesis concludes that this persistence is not a function of organic market demand, but rather a symptom of severe institutional frictions. A dual layer of public exclusionary zoning and inflexible private restrictive covenants effectively paralyzes land-use transitions, rendering Coasian bargaining impossible and legally barring redevelopment \parencite{Coase1960, Ellickson2022, Korngold2024}. 
 
-Consequently, unlocking this \$244.9 billion in latent land value requires more than market forces; it necessitates aggressive legal and regulatory reform. Future economic research must expand upon this baseline valuation by modeling the specific transaction costs of voiding private covenants and by applying bulk-sale discount (plattage) adjustments to large-acreage parcels. Furthermore, as municipalities grapple with both housing shortages and the global energy transition, future spatial models should integrate utility-scale renewable energy infrastructure as a primary, non-residential HBU counterfactual \parencite{Weinand2025}. Ultimately, the \$244.9 billion opportunity cost quantified in this study serves as a stark financial metric of the deadweight loss imposed by inflexible land-use policies in the modern American economy.
+Consequently, unlocking this \$269.4 billion in latent land value requires more than market forces; it necessitates aggressive legal and regulatory reform. Future economic research must expand upon this baseline valuation by modeling the specific transaction costs of voiding private covenants and by applying bulk-sale discount (plattage) adjustments to large-acreage parcels. Furthermore, as municipalities grapple with both housing shortages and the global energy transition, future spatial models should integrate utility-scale renewable energy infrastructure as a primary, non-residential HBU counterfactual \parencite{Weinand2025}. Ultimately, the \$269.4 billion opportunity cost quantified in this study serves as a stark financial metric of the deadweight loss imposed by inflexible land-use policies in the modern American economy.
 
 \newpage
 

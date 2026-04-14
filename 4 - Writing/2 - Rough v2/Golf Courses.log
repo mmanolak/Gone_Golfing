@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.1.22)  2 APR 2026 16:50
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.1.22)  13 APR 2026 12:26
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -649,7 +649,15 @@ Package biblatex Info: Automatic encoding selection.
 
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file '"Golf Courses".bbl' found.
- (Golf Courses.bbl)
+ (Golf Courses.bbl
+
+Package biblatex Warning: The following entry could not be found
+(biblatex)                in the database:
+(biblatex)                Buuren2018
+(biblatex)                Please verify the spelling and rerun
+(biblatex)                LaTeX afterwards.
+
+)
 Package biblatex Info: Reference section=0 on input line 43.
 Package biblatex Info: Reference segment=0 on input line 43.
  (C:\Program Files\MiKTeX\tex/latex/graphics\color.sty
@@ -695,105 +703,127 @@ Overfull \hbox (5.26787pt too wide) in paragraph at lines 82--83
 
 
 Overfull \hbox (11.73157pt too wide) in paragraph at lines 94--95
-[]\T1/cmr/bx/n/10 Section 5 \T1/cmr/m/n/10 presents the em-pir-i-cal re-sults, re-port-ing the pooled ag-gre-gate val-u-a-tion of $244.9 bil-lion, de-com-pos-ing
+[]\T1/cmr/bx/n/10 Section 5 \T1/cmr/m/n/10 presents the em-pir-i-cal re-sults, re-port-ing the pooled ag-gre-gate val-u-a-tion of $269.4 bil-lion, de-com-pos-ing
  []
 
-[2] [3] [4]
-Overfull \hbox (2.2686pt too wide) in paragraph at lines 132--133
+[2] [3]
+
+LaTeX Warning: Citation 'Buuren2018' on page 4 undefined on input line 127.
+
+[4]
+Overfull \hbox (2.2686pt too wide) in paragraph at lines 134--135
 \T1/cmr/m/n/10 This sec-tion es-tab-lishes the for-mal eco-nomic model uti-lized to quan-tify the spa-tial mis-al-lo-ca-tion of recre-ational
  []
 
 [5] [6]
-Underfull \hbox (badness 10000) in paragraph at lines 212--212
+Underfull \hbox (badness 10000) in paragraph at lines 223--223
 []\T1/cmr/m/n/10 Operational clas-si-fi-ca-tion (e.g., Pub-lic,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 213--213
+Underfull \hbox (badness 10000) in paragraph at lines 224--224
 []\T1/cmr/m/n/10 5-digit Fed-eral In-for-ma-tion Pro-cess-ing
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 215--215
+Underfull \hbox (badness 10000) in paragraph at lines 226--226
 []\T1/cmr/m/n/10 Derived bi-nary ge-o-graphic clas-si-fi-ca-tion
  []
 
 
-Underfull \hbox (badness 1221) in paragraph at lines 216--216
+Underfull \hbox (badness 1221) in paragraph at lines 227--227
 []\T1/cmr/m/n/10 Proxied land value per acre as-signed via
  []
 
 
-Overfull \hbox (5.03629pt too wide) in paragraph at lines 205--220
+Overfull \hbox (5.03629pt too wide) in paragraph at lines 216--231
  [][] 
  []
 
 
-Overfull \hbox (0.99113pt too wide) in paragraph at lines 223--224
+Overfull \hbox (0.99113pt too wide) in paragraph at lines 234--235
 [][]\T1/cmr/m/n/10 2008[][]), ap-ply-ing a uni-form res-i-den-tial coun-ter-fac-tual na-tion-ally would sys-tem-at-i-cally over-es-ti-mate op-por-tu-nity
  []
 
 [7]
-Overfull \hbox (1.82207pt too wide) in paragraph at lines 230--231
+Overfull \hbox (1.82207pt too wide) in paragraph at lines 241--242
 \T1/cmr/m/n/10 FHFA met-rics was force-fully de-faulted to the USDA agri-cul-tural state-level pa-ram-e-ter, en-sur-ing a con-ser-va-tive
  []
 
 
-Overfull \hbox (34.30708pt too wide) in paragraph at lines 243--244
+Overfull \hbox (34.30708pt too wide) in paragraph at lines 254--255
 \T1/cmr/m/n/10 na-tive \T1/cmtt/m/n/10 pool() \T1/cmr/m/n/10 vari-ance mech-a-nism. This bi-par-tite vari-ance cal-cu-la-tion ex-plic-itly cap-tures both the within-imputation
  []
 
 [8]
-Overfull \hbox (21.59721pt too wide) in paragraph at lines 254--255
+Overfull \hbox (21.59721pt too wide) in paragraph at lines 265--266
 \T1/cmr/m/n/10 between-imputation vari-ance in-tro-duced by the 38% miss-ing acreage data does not com-pro-mise the macroe-co-nomic
  []
 
 
-Overfull \hbox (28.64436pt too wide) in paragraph at lines 266--277
+Overfull \hbox (28.64436pt too wide) in paragraph at lines 277--288
  [][] 
  []
 
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
-[9] [10] [11] [12]
-Overfull \hbox (3.62938pt too wide) in paragraph at lines 346--347
-\T1/cmr/m/n/10 specif-i-cally quan-ti-fy-ing the ag-gre-gate op-por-tu-nity cost of main-tain-ing 16,297 golf courses in supply-constrained
+[9]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 344.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 344.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 344.
+
+[10] [11]
+Overfull \hbox (0.782pt too wide) in paragraph at lines 372--373
+\T1/cmr/m/n/10 ($\OML/cmm/m/it/10 V[]$\T1/cmr/m/n/10 ), mu-nic-i-pal tax struc-tures ac-tively sub-si-dize the cur-rent spa-tial in-ef-fi-ciency. To il-lus-trate this di-ver-gence
+ []
+
+[12] [13]
+Overfull \hbox (3.62938pt too wide) in paragraph at lines 394--395
+\T1/cmr/m/n/10 specif-i-cally quan-ti-fy-ing the ag-gre-gate op-por-tu-nity cost of main-tain-ing 16,252 golf courses in supply-constrained
  []
 
 
-Overfull \hbox (4.30515pt too wide) in paragraph at lines 352--353
-[]\T1/cmr/m/n/10 Consequently, un-lock-ing this $244.9 bil-lion in la-tent land value re-quires more than mar-ket forces; it ne-ces-si-tates
+Overfull \hbox (4.30515pt too wide) in paragraph at lines 400--401
+[]\T1/cmr/m/n/10 Consequently, un-lock-ing this $269.4 bil-lion in la-tent land value re-quires more than mar-ket forces; it ne-ces-si-tates
  []
 
-[13]
-Overfull \hbox (10.29082pt too wide) in paragraph at lines 356--356
+[14]
+Overfull \hbox (10.29082pt too wide) in paragraph at lines 404--404
 [][]\T1/cmr/m/n/10 Buuren, Stef van (2018). \T1/cmr/m/it/10 Flex-i-ble im-pu-ta-tion of miss-ing data\T1/cmr/m/n/10 . eng. Sec-ond edi-tion. In-ter-na-tional and com-par-a-tive
  []
 
-[14] [15] (Golf Courses.aux)
+[15] [16] (Golf Courses.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-29>
  ***********
 Package rerunfilecheck Info: File `"Golf Courses".out' has not changed.
-(rerunfilecheck)             Checksum: D5CE6B0BF728258A9C88E236B560EC82;6422.
+(rerunfilecheck)             Checksum: B499133837089DE69D9E7B5A237A7EDD;7589.
 Package logreq Info: Writing requests to '"Golf Courses".run.xml'.
 \openout1 = `"Golf Courses.run.xml"'.
 
  ) 
 Here is how much of TeX's memory you used:
- 21402 strings out of 467871
- 375935 string characters out of 5428437
- 1224453 words of memory out of 5000000
- 49979 multiletter control sequences out of 15000+600000
- 640823 words of font info for 66 fonts, out of 8000000 for 9000
+ 21457 strings out of 467871
+ 376551 string characters out of 5428437
+ 1224597 words of memory out of 5000000
+ 50015 multiletter control sequences out of 15000+600000
+ 646396 words of font info for 87 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  63i,11n,67p,1858b,1781s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm2074.pk><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb>
-Output written on "Golf Courses.pdf" (15 pages, 329013 bytes).
+ <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx0900.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\Michael\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm2074.pk><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb>
+Output written on "Golf Courses.pdf" (16 pages, 364102 bytes).
 PDF statistics:
- 817 PDF objects out of 1000 (max. 8388607)
- 75 named destinations out of 1000 (max. 500000)
- 225 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 873 PDF objects out of 1000 (max. 8388607)
+ 82 named destinations out of 1000 (max. 500000)
+ 257 words of extra memory for PDF output out of 10000 (max. 10000000)
 

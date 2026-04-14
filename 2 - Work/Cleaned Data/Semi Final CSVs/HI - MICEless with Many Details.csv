@@ -1,0 +1,36 @@
+course_name,street_address,city,state,zip_code,holes,county_type,Estimated_Price_Per_Acre,latitude,longitude,acreage_source,final_acreage,estimated_land_value
+Wailea Golf Club,100 Wailea Golf Club Dr,Kihei,HI,96753-5476,72,Urban,500800,20.665913,-156.436422,OSM (Medium Reliability),163.9231343,82092705.65
+Moanalua Golf Club,1250 Ala Aolani St,Honolulu,HI,96819-1463,9,Urban,994500,21.362632,-157.897437,Tigris (High Reliability),86.00819271,85535147.66
+The Dunes At Maui Lani Golf Course,1333 Mauilani Pkwy,Kahului,HI,96732-2542,18,Urban,500800,20.862395,-156.476166,OSM (Medium Reliability),64.15568648,32129167.79
+Maui Elleair Golf Club,1345 Piilani Hwy,Kihei,HI,96753-8147,18,Urban,500800,20.754329,-156.44741,OSM (Medium Reliability),114.2496642,57216231.84
+Oahu Country Club,150 Country Club Rd,Honolulu,HI,96817-1409,18,Urban,994500,21.339471,-157.840559,Tigris (High Reliability),107.3718163,106781271.3
+Honolulu Country Club,1690 Ala Puumalu St,Honolulu,HI,96818-1538,18,Urban,994500,21.354867,-157.90361,OSM (Medium Reliability),133.1415158,132409237.5
+Waiehu Municipal Golf Course,200A Halewaiu Rd,Wailuku,HI,96793-5746,18,Urban,500800,20.931819,-156.505197,Tigris (High Reliability),108.2230948,54198125.88
+Kaanapali Golf Courses,2290 Kaanapali Pkwy,Lahaina,HI,96761-1911,36,Urban,500800,20.917566,-156.690951,OSM (Medium Reliability),437.0043199,218851763.4
+Leilehua Golf Course,350 Eastman Rd,Schofield Barracks,HI,96857-5002,18,Urban,994500,21.482902,-158.01844,Tigris (High Reliability),195.493989,194418772.1
+Pukalani Country Club,360 Pukalani St,Makawao,HI,96768-8434,18,Urban,500800,20.831479,-156.346284,OSM (Medium Reliability),113.2138129,56697477.49
+Ala Wai Golf Course,404 Kapahulu Ave,Honolulu,HI,96815-3887,18,Urban,994500,21.274176,-157.816271,Tigris (High Reliability),148.4008392,147584634.6
+Olomana Golf Links,41-1801 Kalanianaole Hwy,Waimanalo,HI,96795-1146,18,Urban,994500,21.35463,-157.729679,OSM (Medium Reliability),124.4301495,123745783.7
+Pali Municipal Golf Course,45-050 Kamehameha Hwy,Kaneohe,HI,96744-5296,18,Urban,994500,21.372705,-157.785483,Tigris (High Reliability),235.6336804,234337695.1
+Bayview Golf Park,45-285 Kaneohe Bay Dr,Kaneohe,HI,96744-2366,18,Urban,994500,21.405911,-157.789901,OSM (Medium Reliability),89.82742861,89333377.75
+Koolau Golf Club,45-550 Kionaole Rd,Kaneohe,HI,96744-4506,18,Urban,994500,21.378237,-157.791691,Tigris (High Reliability),235.6336804,234337695.1
+Maui Country Club,48 Nonohe Pl,Paia,HI,96779-9701,9,Urban,500800,20.910627,-156.404184,Tigris (High Reliability),120.4292285,60310957.66
+Waialae Country Club,4997 Kahala Ave,Honolulu,HI,96816-5409,18,Urban,994500,21.270943,-157.776986,Tigris (High Reliability),165.3954339,164485759.1
+Makena Golf Courses,5414 Makena Alanui,Kihei,HI,96753-8442,36,Urban,500800,20.648525,-156.43854,OSM (Medium Reliability),211.8606295,106099803.2
+Kahuku Golf Course,56-501 Kamehameha Hwy,Kahuku,HI,96731-2202,9,Urban,994500,21.697875,-157.990853,OSM (Medium Reliability),498.1640296,495424127.4
+The Turtle Bay Resort & Golf Club,57-049 Kuilima Dr,Kahuku,HI,96731-2143,36,Urban,994500,21.703407,-157.997723,OSM (Medium Reliability),498.1640296,495424127.4
+Makaha Resort Golf Club,84-626 Makaha Valley Rd,Waianae,HI,96792-1745,18,Urban,994500,21.472193,-158.199179,OSM (Medium Reliability),132.1560296,131429171.4
+Coral Creek Golf Course,91-1111 Geiger Rd,Ewa Beach,HI,96706-4746,18,Urban,994500,21.3302,-158.032028,OSM (Medium Reliability),195.5577411,194482173.5
+West Loch Municipal Golf Course,91-1126 Okupe St,Ewa Beach,HI,96706-3555,18,Urban,994500,21.368868,-158.024637,Tigris (High Reliability),150.226243,149399998.6
+Hawaii Prince Golf Club,91-1200 Fort Weaver Rd,Ewa Beach,HI,96706-2200,54,Urban,994500,21.330739,-158.021298,Tigris (High Reliability),271.2766737,269784652
+Ewa Villages Golf Course,91-1760 Park Row,Ewa Beach,HI,96706-3633,18,Urban,994500,21.343001,-158.039904,OSM (Medium Reliability),232.3920229,231113866.8
+Kapolei Golf Course,91-701 Farrington Hwy,Kapolei,HI,96707-2646,18,Urban,994500,21.349074,-158.064999,OSM (Medium Reliability),190.9946163,189944145.9
+Ko Olina Golf Club,92-1220 Aliinui Dr,Kapolei,HI,96707-4296,18,Urban,994500,21.33872,-158.120959,OSM (Medium Reliability),187.7678015,186735078.6
+Ted Makalena Golf Course,93-059 Waipio Point Access Rd,Waipahu,HI,96797-3259,18,Urban,994500,21.396544,-157.994877,OSM (Medium Reliability),133.1468784,132414570.6
+Royal Kunia Country Club,94-1509 Anonui St,Waipahu,HI,96797-5444,18,Urban,994500,21.40624,-158.025362,OSM (Medium Reliability),154.0494006,153202128.9
+Waikele Golf Club,94-200 Paioa Pl,Waipahu,HI,96797-5669,18,Urban,994500,21.403471,-158.008718,Tigris (High Reliability),36.37480638,36174744.94
+Navy Marine Golf Course,943 Valkenburgh St Bldg 888,Honolulu,HI,96818-3910,18,Urban,994500,21.343934,-157.927828,Tigris (High Reliability),152.6945119,151854692
+Mililani Golf Club,95-176 Kuahelani Ave,Mililani,HI,96789-1523,18,Urban,994500,21.454118,-158.022744,Tigris (High Reliability),126.9229867,126224910.3
+Pearl Country Club,98-535 Kaonohi St,Aiea,HI,96701-2404,18,Urban,994500,21.393313,-157.936107,Tigris (High Reliability),224.7394196,223503352.8
+Cavendish Golf Course,Adjacent to Lodge at Koele,Lanai City,HI,96763,9,Urban,500800,20.831222,-156.916267,Tigris (High Reliability),61.00165268,30549627.66
+The Experience at Koele,The Lodge At Koele,Lanai,HI,96763,18,Urban,500800,20.835702,-156.917174,Tigris (High Reliability),61.00165268,30549627.66

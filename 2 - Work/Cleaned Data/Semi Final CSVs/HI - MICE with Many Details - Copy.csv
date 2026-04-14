@@ -1,0 +1,200 @@
+course_name,street_address,city,state,zip_code,holes,county_type,Estimated_Price_Per_Acre,latitude,longitude,acreage_source,final_acreage,estimated_land_value
+Hualalai Golf Club Kaupulehu,100 Kaahumanu Drive,Kona,HI,96740,36,Rural,14400,19.68068,-155.970539,MICE Imputed (Missing),117.1301398,1686674.013
+Hualalai Golf Club Kaupulehu,100 Kaahumanu Drive,Kona,HI,96740,36,Rural,18700,19.68068,-155.970539,MICE Imputed (Missing),180.4284151,3374011.363
+Hualalai Golf Club Kaupulehu,100 Kaahumanu Drive,Kona,HI,96740,36,Rural,49200,19.68068,-155.970539,MICE Imputed (Missing),148.8716308,7324484.234
+Hualalai Golf Club Kaupulehu,100 Kaahumanu Drive,Kona,HI,96740,36,Rural,126500,19.68068,-155.970539,MICE Imputed (Missing),88.37799702,11179816.62
+Hualalai Golf Club Kaupulehu,100 Kaahumanu Drive,Kona,HI,96740,36,Rural,155200,19.68068,-155.970539,MICE Imputed (Missing),248.1351357,38510573.06
+Hualalai Golf Club Kaupulehu,100 Kaupulehu Dr,Kona,HI,96740,36,Rural,1200,19.826208,-155.991799,MICE Imputed (Cleaned <30 ac),210.5051011,252606.1213
+Hualalai Golf Club Kaupulehu,100 Kaupulehu Dr,Kona,HI,96740,36,Rural,14400,19.826208,-155.991799,MICE Imputed (Cleaned <30 ac),362.4315807,5219014.762
+Hualalai Golf Club Kaupulehu,100 Kaupulehu Dr,Kona,HI,96740,36,Rural,32700,19.826208,-155.991799,MICE Imputed (Cleaned <30 ac),40.10379167,1311393.988
+Hualalai Golf Club Kaupulehu,100 Kaupulehu Dr,Kona,HI,96740,36,Rural,46000,19.826208,-155.991799,MICE Imputed (Cleaned <30 ac),296.2364724,13626877.73
+Hualalai Golf Club Kaupulehu,100 Kaupulehu Dr,Kona,HI,96740,36,Rural,1105700,19.826208,-155.991799,MICE Imputed (Cleaned <30 ac),88.37799702,97719551.31
+Wailea Golf Club,100 Wailea Golf Club Dr,Kihei,HI,96753-5476,72,Urban,500800,20.665913,-156.436422,OSM (Medium Reliability),163.9231343,82092705.65
+Moanalua Golf Club,1250 Ala Aolani St,Honolulu,HI,96819-1463,9,Urban,994500,21.362632,-157.897437,Tigris (High Reliability),86.00819271,85535147.66
+The Dunes At Maui Lani Golf Course,1333 Mauilani Pkwy,Kahului,HI,96732-2542,18,Urban,500800,20.862395,-156.476166,OSM (Medium Reliability),64.15568648,32129167.79
+Maui Elleair Golf Club,1345 Piilani Hwy,Kihei,HI,96753-8147,18,Urban,500800,20.754329,-156.44741,OSM (Medium Reliability),114.2496642,57216231.84
+Mamala Bay Golf Course,15 SVS/SVBG,Hickam Afb,HI,96853,18,Urban,994500,21.334661,-157.952015,MICE Imputed (Missing),109.1189297,108518775.6
+Oahu Country Club,150 Country Club Rd,Honolulu,HI,96817-1409,18,Urban,994500,21.339471,-157.840559,Tigris (High Reliability),107.3718163,106781271.3
+Honolulu Country Club,1690 Ala Puumalu St,Honolulu,HI,96818-1538,18,Urban,994500,21.354867,-157.90361,OSM (Medium Reliability),133.1415158,132409237.5
+Waiehu Municipal Golf Course,200A Halewaiu Rd,Wailuku,HI,96793-5746,18,Urban,500800,20.931819,-156.505197,Tigris (High Reliability),108.2230948,54198125.88
+Poipu Bay Resort Golf Course,2250 Ainako St,Koloa,HI,96756-9411,18,Rural,1200,21.877245,-159.43724,OSM (Medium Reliability),192.1091126,230530.9351
+Poipu Bay Resort Golf Course,2250 Ainako St,Koloa,HI,96756-9411,18,Rural,4300,21.877245,-159.43724,OSM (Medium Reliability),192.1091126,826069.1843
+Poipu Bay Resort Golf Course,2250 Ainako St,Koloa,HI,96756-9411,18,Rural,20400,21.877245,-159.43724,OSM (Medium Reliability),192.1091126,3919025.897
+Poipu Bay Resort Golf Course,2250 Ainako St,Koloa,HI,96756-9411,18,Rural,143500,21.877245,-159.43724,OSM (Medium Reliability),192.1091126,27567657.66
+Poipu Bay Resort Golf Course,2250 Ainako St,Koloa,HI,96756-9411,18,Rural,157400,21.877245,-159.43724,OSM (Medium Reliability),192.1091126,30237974.33
+Kaanapali Golf Courses,2290 Kaanapali Pkwy,Lahaina,HI,96761-1911,36,Urban,500800,20.917566,-156.690951,OSM (Medium Reliability),437.0043199,218851763.4
+King Kamehameha Golf Club,2500 Honoapiilani Hwy,Wailuku,HI,96793-9500,18,Unknown,1200,20.78965,-156.514959,MICE Imputed (Missing),192.1091126,230530.9351
+King Kamehameha Golf Club,2500 Honoapiilani Hwy,Wailuku,HI,96793-9500,18,Unknown,2360,20.78965,-156.514959,MICE Imputed (Missing),152.5644331,360052.062
+King Kamehameha Golf Club,2500 Honoapiilani Hwy,Wailuku,HI,96793-9500,18,Unknown,97700,20.78965,-156.514959,MICE Imputed (Missing),123.4188379,12058020.46
+King Kamehameha Golf Club,2500 Honoapiilani Hwy,Wailuku,HI,96793-9500,18,Unknown,143500,20.78965,-156.514959,MICE Imputed (Missing),130.3900713,18710975.23
+King Kamehameha Golf Club,2500 Honoapiilani Hwy,Wailuku,HI,96793-9500,18,Unknown,1105700,20.78965,-156.514959,MICE Imputed (Missing),492.4784181,544533386.9
+Kiahuna Golf Club,2545 Kiahuna Plantation Dr,Koloa,HI,96756-9564,18,Rural,18700,21.881607,-159.457306,OSM (Medium Reliability),192.3741063,3597395.787
+Kiahuna Golf Club,2545 Kiahuna Plantation Dr,Koloa,HI,96756-9564,18,Rural,49200,21.881607,-159.457306,OSM (Medium Reliability),192.3741063,9464806.028
+Kiahuna Golf Club,2545 Kiahuna Plantation Dr,Koloa,HI,96756-9564,18,Rural,139000,21.881607,-159.457306,OSM (Medium Reliability),192.3741063,26740000.77
+Kiahuna Golf Club,2545 Kiahuna Plantation Dr,Koloa,HI,96756-9564,18,Rural,155200,21.881607,-159.457306,OSM (Medium Reliability),192.3741063,29856461.29
+Kiahuna Golf Club,2545 Kiahuna Plantation Dr,Koloa,HI,96756-9564,18,Rural,1105700,21.881607,-159.457306,OSM (Medium Reliability),192.3741063,212708049.3
+Mid Pacific Country Club,266 Kaelepulu Dr,Kailua,HI,96734-3307,18,Unknown,4300,21.391181,-157.719205,Tigris (High Reliability),152.6066022,656208.3895
+Mid Pacific Country Club,266 Kaelepulu Dr,Kailua,HI,96734-3307,18,Unknown,9790,21.391181,-157.719205,Tigris (High Reliability),152.6066022,1494018.636
+Mid Pacific Country Club,266 Kaelepulu Dr,Kailua,HI,96734-3307,18,Unknown,67600,21.391181,-157.719205,Tigris (High Reliability),152.6066022,10316206.31
+Mid Pacific Country Club,266 Kaelepulu Dr,Kailua,HI,96734-3307,18,Unknown,97700,21.391181,-157.719205,Tigris (High Reliability),152.6066022,14909665.04
+Mid Pacific Country Club,266 Kaelepulu Dr,Kailua,HI,96734-3307,18,Unknown,143500,21.391181,-157.719205,Tigris (High Reliability),152.6066022,21899047.42
+Wailua Municipal Golf Course,3-5350 Kuhio Hwy,Wailua,HI,96766-9100,18,Rural,1200,22.06144,-159.320846,MICE Imputed (Missing),193.1790836,231814.9003
+Wailua Municipal Golf Course,3-5350 Kuhio Hwy,Wailua,HI,96766-9100,18,Rural,2360,22.06144,-159.320846,MICE Imputed (Missing),209.5744463,494595.6933
+Wailua Municipal Golf Course,3-5350 Kuhio Hwy,Wailua,HI,96766-9100,18,Rural,4300,22.06144,-159.320846,MICE Imputed (Missing),114.2496642,491273.5561
+Wailua Municipal Golf Course,3-5350 Kuhio Hwy,Wailua,HI,96766-9100,18,Rural,4580,22.06144,-159.320846,MICE Imputed (Missing),229.1857961,1049670.946
+Wailua Municipal Golf Course,3-5350 Kuhio Hwy,Wailua,HI,96766-9100,18,Rural,46000,22.06144,-159.320846,MICE Imputed (Missing),198.1152387,9113300.978
+Kapalua Golf Club,300 Kapalua Dr,Lahaina,HI,96761-9041,36,Unknown,1200,20.998829,-156.663495,OSM (Medium Reliability),91.41642124,109699.7055
+Kapalua Golf Club,300 Kapalua Dr,Lahaina,HI,96761-9041,36,Unknown,67600,20.998829,-156.663495,OSM (Medium Reliability),91.41642124,6179750.076
+Kapalua Golf Club,300 Kapalua Dr,Lahaina,HI,96761-9041,36,Unknown,97700,20.998829,-156.663495,OSM (Medium Reliability),91.41642124,8931384.356
+Kapalua Golf Club,300 Kapalua Dr,Lahaina,HI,96761-9041,36,Unknown,143500,20.998829,-156.663495,OSM (Medium Reliability),91.41642124,13118256.45
+Kapalua Golf Club,300 Kapalua Dr,Lahaina,HI,96761-9041,36,Unknown,1105700,20.998829,-156.663495,OSM (Medium Reliability),91.41642124,101079137
+Kauai Lagoon Resort,3351 Hoolaulea Way,Lihue,HI,96766-1703,18,Rural,5470,21.962646,-159.346625,OSM (Medium Reliability),492.4784181,2693856.947
+Kauai Lagoon Resort,3351 Hoolaulea Way,Lihue,HI,96766-1703,18,Rural,20400,21.962646,-159.346625,OSM (Medium Reliability),492.4784181,10046559.73
+Kauai Lagoon Resort,3351 Hoolaulea Way,Lihue,HI,96766-1703,18,Rural,83300,21.962646,-159.346625,OSM (Medium Reliability),492.4784181,41023452.23
+Kauai Lagoon Resort,3351 Hoolaulea Way,Lihue,HI,96766-1703,18,Rural,143500,21.962646,-159.346625,OSM (Medium Reliability),492.4784181,70670653
+Kauai Lagoon Resort,3351 Hoolaulea Way,Lihue,HI,96766-1703,18,Rural,157400,21.962646,-159.346625,OSM (Medium Reliability),492.4784181,77516103.01
+Hilo Municipal Golf Course,340 Haihai St,Hilo,HI,96720-5710,18,Rural,9790,19.674045,-155.077061,Tigris (High Reliability),152.617104,1494121.448
+Hilo Municipal Golf Course,340 Haihai St,Hilo,HI,96720-5710,18,Rural,14400,19.674045,-155.077061,Tigris (High Reliability),152.617104,2197686.297
+Hilo Municipal Golf Course,340 Haihai St,Hilo,HI,96720-5710,18,Rural,20400,19.674045,-155.077061,Tigris (High Reliability),152.617104,3113388.921
+Hilo Municipal Golf Course,340 Haihai St,Hilo,HI,96720-5710,18,Rural,46000,19.674045,-155.077061,Tigris (High Reliability),152.617104,7020386.784
+Hilo Municipal Golf Course,340 Haihai St,Hilo,HI,96720-5710,18,Rural,1105700,19.674045,-155.077061,Tigris (High Reliability),152.617104,168748731.9
+Leilehua Golf Course,350 Eastman Rd,Schofield Barracks,HI,96857-5002,18,Urban,994500,21.482902,-158.01844,Tigris (High Reliability),195.493989,194418772.1
+Pukalani Country Club,360 Pukalani St,Makawao,HI,96768-8434,18,Urban,500800,20.831479,-156.346284,OSM (Medium Reliability),113.2138129,56697477.49
+Ala Wai Golf Course,404 Kapahulu Ave,Honolulu,HI,96815-3887,18,Urban,994500,21.274176,-157.816271,Tigris (High Reliability),148.4008392,147584634.6
+Makai Golf Club At Princeville,4080 Lei O Papa Rd,Princeville,HI,96722-5115,72,Rural,1200,22.220123,-159.482942,MICE Imputed (Missing),149.3249293,179189.9151
+Makai Golf Club At Princeville,4080 Lei O Papa Rd,Princeville,HI,96722-5115,72,Rural,4580,22.220123,-159.482942,MICE Imputed (Missing),136.1770231,623690.7657
+Makai Golf Club At Princeville,4080 Lei O Papa Rd,Princeville,HI,96722-5115,72,Rural,49200,22.220123,-159.482942,MICE Imputed (Missing),264.6628793,13021413.66
+Makai Golf Club At Princeville,4080 Lei O Papa Rd,Princeville,HI,96722-5115,72,Rural,67600,22.220123,-159.482942,MICE Imputed (Missing),149.3249293,10094365.22
+Makai Golf Club At Princeville,4080 Lei O Papa Rd,Princeville,HI,96722-5115,72,Rural,1105700,22.220123,-159.482942,MICE Imputed (Missing),163.9231343,181249809.6
+Olomana Golf Links,41-1801 Kalanianaole Hwy,Waimanalo,HI,96795-1146,18,Urban,994500,21.35463,-157.729679,OSM (Medium Reliability),124.4301495,123745783.7
+Puakea Golf Course,4150 Nuhou St,Lihue,HI,96766-8000,18,Rural,32700,21.963986,-159.376758,OSM (Medium Reliability),101.681017,3324969.257
+Puakea Golf Course,4150 Nuhou St,Lihue,HI,96766-8000,18,Rural,126500,21.963986,-159.376758,OSM (Medium Reliability),101.681017,12862648.65
+Puakea Golf Course,4150 Nuhou St,Lihue,HI,96766-8000,18,Rural,126600,21.963986,-159.376758,OSM (Medium Reliability),101.681017,12872816.75
+Puakea Golf Course,4150 Nuhou St,Lihue,HI,96766-8000,18,Rural,157400,21.963986,-159.376758,OSM (Medium Reliability),101.681017,16004592.08
+Puakea Golf Course,4150 Nuhou St,Lihue,HI,96766-8000,18,Rural,1105700,21.963986,-159.376758,OSM (Medium Reliability),101.681017,112428700.5
+Pali Municipal Golf Course,45-050 Kamehameha Hwy,Kaneohe,HI,96744-5296,18,Urban,994500,21.372705,-157.785483,Tigris (High Reliability),235.6336804,234337695.1
+Bayview Golf Park,45-285 Kaneohe Bay Dr,Kaneohe,HI,96744-2366,18,Urban,994500,21.405911,-157.789901,OSM (Medium Reliability),89.82742861,89333377.75
+Koolau Golf Club,45-550 Kionaole Rd,Kaneohe,HI,96744-4506,18,Urban,994500,21.378237,-157.791691,Tigris (High Reliability),235.6336804,234337695.1
+Waimea Golf Club,47-5220 Mamamlahoa Hwy,Kamuela,HI,96743,18,Rural,9350,20.04263,-155.597189,OSM (Medium Reliability),70.62195097,660315.2416
+Waimea Golf Club,47-5220 Mamamlahoa Hwy,Kamuela,HI,96743,18,Rural,14400,20.04263,-155.597189,OSM (Medium Reliability),70.62195097,1016956.094
+Waimea Golf Club,47-5220 Mamamlahoa Hwy,Kamuela,HI,96743,18,Rural,32700,20.04263,-155.597189,OSM (Medium Reliability),70.62195097,2309337.797
+Waimea Golf Club,47-5220 Mamamlahoa Hwy,Kamuela,HI,96743,18,Rural,83300,20.04263,-155.597189,OSM (Medium Reliability),70.62195097,5882808.516
+Waimea Golf Club,47-5220 Mamamlahoa Hwy,Kamuela,HI,96743,18,Rural,126500,20.04263,-155.597189,OSM (Medium Reliability),70.62195097,8933676.798
+Maui Country Club,48 Nonohe Pl,Paia,HI,96779-9701,9,Urban,500800,20.910627,-156.404184,Tigris (High Reliability),120.4292285,60310957.66
+Waialae Country Club,4997 Kahala Ave,Honolulu,HI,96816-5409,18,Urban,994500,21.270943,-157.776986,Tigris (High Reliability),165.3954339,164485759.1
+Princeville Golf Club,5-3900 Kuhio Hwy,Princeville,HI,96722-5519,18,Rural,1200,22.209682,-159.452736,MICE Imputed (Missing),495.0835548,594100.2657
+Princeville Golf Club,5-3900 Kuhio Hwy,Princeville,HI,96722-5519,18,Rural,2360,22.209682,-159.452736,MICE Imputed (Missing),129.8469902,306438.8968
+Princeville Golf Club,5-3900 Kuhio Hwy,Princeville,HI,96722-5519,18,Rural,32700,22.209682,-159.452736,MICE Imputed (Missing),138.5822981,4531641.148
+Princeville Golf Club,5-3900 Kuhio Hwy,Princeville,HI,96722-5519,18,Rural,41700,22.209682,-159.452736,MICE Imputed (Missing),105.9760387,4419200.813
+Princeville Golf Club,5-3900 Kuhio Hwy,Princeville,HI,96722-5519,18,Rural,126500,22.209682,-159.452736,MICE Imputed (Missing),113.2138129,14321547.33
+Makena Golf Courses,5414 Makena Alanui,Kihei,HI,96753-8442,36,Urban,500800,20.648525,-156.43854,OSM (Medium Reliability),211.8606295,106099803.2
+Kahuku Golf Course,56-501 Kamehameha Hwy,Kahuku,HI,96731-2202,9,Urban,994500,21.697875,-157.990853,OSM (Medium Reliability),498.1640296,495424127.4
+The Turtle Bay Resort & Golf Club,57-049 Kuilima Dr,Kahuku,HI,96731-2143,36,Urban,994500,21.703407,-157.997723,OSM (Medium Reliability),498.1640296,495424127.4
+Waikoloa Beach Resort Golf Course,600 Waikoloa Beach Dr,Waikoloa,HI,96738-5705,36,Rural,4300,19.92067,-155.886632,OSM (Medium Reliability),85.62380326,368182.354
+Waikoloa Beach Resort Golf Course,600 Waikoloa Beach Dr,Waikoloa,HI,96738-5705,36,Rural,32700,19.92067,-155.886632,OSM (Medium Reliability),85.62380326,2799898.367
+Waikoloa Beach Resort Golf Course,600 Waikoloa Beach Dr,Waikoloa,HI,96738-5705,36,Rural,126500,19.92067,-155.886632,OSM (Medium Reliability),85.62380326,10831411.11
+Waikoloa Beach Resort Golf Course,600 Waikoloa Beach Dr,Waikoloa,HI,96738-5705,36,Rural,139000,19.92067,-155.886632,OSM (Medium Reliability),85.62380326,11901708.65
+Waikoloa Beach Resort Golf Course,600 Waikoloa Beach Dr,Waikoloa,HI,96738-5705,36,Rural,155200,19.92067,-155.886632,OSM (Medium Reliability),85.62380326,13288814.27
+Hapuna Golf Course,62-100 Kanuna'oa Drive,Kamuela,HI,96743,18,Rural,1200,19.995096,-155.822606,OSM (Medium Reliability),89.29149335,107149.792
+Hapuna Golf Course,62-100 Kanuna'oa Drive,Kamuela,HI,96743,18,Rural,20400,19.995096,-155.822606,OSM (Medium Reliability),89.29149335,1821546.464
+Hapuna Golf Course,62-100 Kanuna'oa Drive,Kamuela,HI,96743,18,Rural,67600,19.995096,-155.822606,OSM (Medium Reliability),89.29149335,6036104.95
+Hapuna Golf Course,62-100 Kanuna'oa Drive,Kamuela,HI,96743,18,Rural,126500,19.995096,-155.822606,OSM (Medium Reliability),89.29149335,11295373.91
+Hapuna Golf Course,62-100 Kanuna'oa Drive,Kamuela,HI,96743,18,Rural,1105700,19.995096,-155.822606,OSM (Medium Reliability),89.29149335,98729604.2
+Mauna Kea Resort,62-100 Mauna Kea Beach Dr,Kamuela,HI,96743-9706,18,Rural,1200,20.007873,-155.825079,OSM (Medium Reliability),52.00569516,62406.83419
+Mauna Kea Resort,62-100 Mauna Kea Beach Dr,Kamuela,HI,96743-9706,18,Rural,5470,20.007873,-155.825079,OSM (Medium Reliability),52.00569516,284471.1525
+Mauna Kea Resort,62-100 Mauna Kea Beach Dr,Kamuela,HI,96743-9706,18,Rural,18700,20.007873,-155.825079,OSM (Medium Reliability),52.00569516,972506.4994
+Mauna Kea Resort,62-100 Mauna Kea Beach Dr,Kamuela,HI,96743-9706,18,Rural,41700,20.007873,-155.825079,OSM (Medium Reliability),52.00569516,2168637.488
+Mauna Kea Resort,62-100 Mauna Kea Beach Dr,Kamuela,HI,96743-9706,18,Rural,139000,20.007873,-155.825079,OSM (Medium Reliability),52.00569516,7228791.627
+Mauna Lani Resort Golf Course,68-1050 Makaiwa Pl,Kamuela,HI,96743-9727,36,Rural,4580,19.936373,-155.866496,OSM (Medium Reliability),88.37799702,404771.2264
+Mauna Lani Resort Golf Course,68-1050 Makaiwa Pl,Kamuela,HI,96743-9727,36,Rural,5470,19.936373,-155.866496,OSM (Medium Reliability),88.37799702,483427.6437
+Mauna Lani Resort Golf Course,68-1050 Makaiwa Pl,Kamuela,HI,96743-9727,36,Rural,14400,19.936373,-155.866496,OSM (Medium Reliability),88.37799702,1272643.157
+Mauna Lani Resort Golf Course,68-1050 Makaiwa Pl,Kamuela,HI,96743-9727,36,Rural,46000,19.936373,-155.866496,OSM (Medium Reliability),88.37799702,4065387.863
+Mauna Lani Resort Golf Course,68-1050 Makaiwa Pl,Kamuela,HI,96743-9727,36,Rural,83300,19.936373,-155.866496,OSM (Medium Reliability),88.37799702,7361887.152
+Waikoloa Village Golf Club,68-1792 Melia St,Waikoloa,HI,96738-5530,18,Rural,1200,19.930737,-155.793217,OSM (Medium Reliability),163.6919566,196430.348
+Waikoloa Village Golf Club,68-1792 Melia St,Waikoloa,HI,96738-5530,18,Rural,5470,19.930737,-155.793217,OSM (Medium Reliability),163.6919566,895395.0028
+Waikoloa Village Golf Club,68-1792 Melia St,Waikoloa,HI,96738-5530,18,Rural,20400,19.930737,-155.793217,OSM (Medium Reliability),163.6919566,3339315.915
+Waikoloa Village Golf Club,68-1792 Melia St,Waikoloa,HI,96738-5530,18,Rural,126500,19.930737,-155.793217,OSM (Medium Reliability),163.6919566,20707032.51
+Waikoloa Village Golf Club,68-1792 Melia St,Waikoloa,HI,96738-5530,18,Rural,157400,19.930737,-155.793217,OSM (Medium Reliability),163.6919566,25765113.98
+Big Island Country Club,71-1420 Mamalahoa Hwy,Kailua Kona,HI,96740,18,Rural,4300,19.819716,-155.83696,OSM (Medium Reliability),249.4054157,1072443.287
+Big Island Country Club,71-1420 Mamalahoa Hwy,Kailua Kona,HI,96740,18,Rural,49200,19.819716,-155.83696,OSM (Medium Reliability),249.4054157,12270746.45
+Big Island Country Club,71-1420 Mamalahoa Hwy,Kailua Kona,HI,96740,18,Rural,67600,19.819716,-155.83696,OSM (Medium Reliability),249.4054157,16859806.1
+Big Island Country Club,71-1420 Mamalahoa Hwy,Kailua Kona,HI,96740,18,Rural,97700,19.819716,-155.83696,OSM (Medium Reliability),249.4054157,24366909.11
+Big Island Country Club,71-1420 Mamalahoa Hwy,Kailua Kona,HI,96740,18,Rural,155200,19.819716,-155.83696,OSM (Medium Reliability),249.4054157,38707720.51
+Nanea Golf Club,72-2921 Kaupulehu Rd,Kailua Kona,HI,96740,18,Rural,9350,19.690492,-155.980271,MICE Imputed (Missing),223.3458546,2088283.741
+Nanea Golf Club,72-2921 Kaupulehu Rd,Kailua Kona,HI,96740,18,Rural,97700,19.690492,-155.980271,MICE Imputed (Missing),171.6868411,16773804.37
+Nanea Golf Club,72-2921 Kaupulehu Rd,Kailua Kona,HI,96740,18,Rural,143500,19.690492,-155.980271,MICE Imputed (Missing),192.8595002,27675338.29
+Nanea Golf Club,72-2921 Kaupulehu Rd,Kailua Kona,HI,96740,18,Rural,155200,19.690492,-155.980271,MICE Imputed (Missing),193.1790836,29981393.78
+Nanea Golf Club,72-2921 Kaupulehu Rd,Kailua Kona,HI,96740,18,Rural,157400,19.690492,-155.980271,MICE Imputed (Missing),194.1146014,30553638.26
+Makalei Hawaii Country Club,72-3890 Hawaii Belt Rd,Kailua Kona,HI,96740-9183,18,Rural,4300,19.743564,-155.975138,OSM (Medium Reliability),495.0835548,2128859.286
+Makalei Hawaii Country Club,72-3890 Hawaii Belt Rd,Kailua Kona,HI,96740-9183,18,Rural,9790,19.743564,-155.975138,OSM (Medium Reliability),495.0835548,4846868.001
+Makalei Hawaii Country Club,72-3890 Hawaii Belt Rd,Kailua Kona,HI,96740-9183,18,Rural,41700,19.743564,-155.975138,OSM (Medium Reliability),495.0835548,20644984.23
+Makalei Hawaii Country Club,72-3890 Hawaii Belt Rd,Kailua Kona,HI,96740-9183,18,Rural,67600,19.743564,-155.975138,OSM (Medium Reliability),495.0835548,33467648.3
+Makalei Hawaii Country Club,72-3890 Hawaii Belt Rd,Kailua Kona,HI,96740-9183,18,Rural,97700,19.743564,-155.975138,OSM (Medium Reliability),495.0835548,48369663.3
+Kohanaiki Golf & Ocean Club,73-4676 Queen Kaahumanu Hwy,Kailua Kona,HI,96740,18,Rural,20400,19.701721,-156.034594,OSM (Medium Reliability),407.9937326,8323072.146
+Kohanaiki Golf & Ocean Club,73-4676 Queen Kaahumanu Hwy,Kailua Kona,HI,96740,18,Rural,49200,19.701721,-156.034594,OSM (Medium Reliability),407.9937326,20073291.65
+Kohanaiki Golf & Ocean Club,73-4676 Queen Kaahumanu Hwy,Kailua Kona,HI,96740,18,Rural,83300,19.701721,-156.034594,OSM (Medium Reliability),407.9937326,33985877.93
+Kohanaiki Golf & Ocean Club,73-4676 Queen Kaahumanu Hwy,Kailua Kona,HI,96740,18,Rural,126500,19.701721,-156.034594,OSM (Medium Reliability),407.9937326,51611207.18
+Kohanaiki Golf & Ocean Club,73-4676 Queen Kaahumanu Hwy,Kailua Kona,HI,96740,18,Rural,157400,19.701721,-156.034594,OSM (Medium Reliability),407.9937326,64218213.52
+Luana Hills Country Club,770 Auloa Rd,Kailua,HI,96734-4648,18,Urban,994500,21.376058,-157.763524,MICE Imputed (Missing),268.1929021,266717841.1
+Club At Hokulia,78-6831 Alii Dr,Kailua Kona,HI,96740-2440,18,Rural,2360,19.571484,-155.96333,OSM (Medium Reliability),56.64013535,133670.7194
+Club At Hokulia,78-6831 Alii Dr,Kailua Kona,HI,96740-2440,18,Rural,9350,19.571484,-155.96333,OSM (Medium Reliability),56.64013535,529585.2655
+Club At Hokulia,78-6831 Alii Dr,Kailua Kona,HI,96740-2440,18,Rural,9790,19.571484,-155.96333,OSM (Medium Reliability),56.64013535,554506.925
+Club At Hokulia,78-6831 Alii Dr,Kailua Kona,HI,96740-2440,18,Rural,20400,19.571484,-155.96333,OSM (Medium Reliability),56.64013535,1155458.761
+Club At Hokulia,78-6831 Alii Dr,Kailua Kona,HI,96740-2440,18,Rural,46000,19.571484,-155.96333,OSM (Medium Reliability),56.64013535,2605446.226
+Kona Country Club,78-7000 Alii Dr,Kailua Kona,HI,96740-2597,36,Rural,18700,19.562352,-155.958967,OSM (Medium Reliability),108.6865693,2032438.846
+Kona Country Club,78-7000 Alii Dr,Kailua Kona,HI,96740-2597,36,Rural,67600,19.562352,-155.958967,OSM (Medium Reliability),108.6865693,7347212.084
+Kona Country Club,78-7000 Alii Dr,Kailua Kona,HI,96740-2597,36,Rural,83300,19.562352,-155.958967,OSM (Medium Reliability),108.6865693,9053591.222
+Kona Country Club,78-7000 Alii Dr,Kailua Kona,HI,96740-2597,36,Rural,126500,19.562352,-155.958967,OSM (Medium Reliability),108.6865693,13748851.02
+Kona Country Club,78-7000 Alii Dr,Kailua Kona,HI,96740-2597,36,Rural,1105700,19.562352,-155.958967,OSM (Medium Reliability),108.6865693,120174739.7
+Makaha Resort Golf Club,84-626 Makaha Valley Rd,Waianae,HI,96792-1745,18,Urban,994500,21.472193,-158.199179,OSM (Medium Reliability),132.1560296,131429171.4
+Kukuiolono Golf Club,854 Puu Rd,Kalaheo,HI,96741-9750,9,Rural,5470,21.910894,-159.524578,OSM (Medium Reliability),150.5297565,823397.768
+Kukuiolono Golf Club,854 Puu Rd,Kalaheo,HI,96741-9750,9,Rural,49200,21.910894,-159.524578,OSM (Medium Reliability),150.5297565,7406064.019
+Kukuiolono Golf Club,854 Puu Rd,Kalaheo,HI,96741-9750,9,Rural,83300,21.910894,-159.524578,OSM (Medium Reliability),150.5297565,12539128.72
+Kukuiolono Golf Club,854 Puu Rd,Kalaheo,HI,96741-9750,9,Rural,97700,21.910894,-159.524578,OSM (Medium Reliability),150.5297565,14706757.21
+Kukuiolono Golf Club,854 Puu Rd,Kalaheo,HI,96741-9750,9,Rural,139000,21.910894,-159.524578,OSM (Medium Reliability),150.5297565,20923636.15
+Kukio Makai Beach Golf Club,87 Mile Marker,Kailua Kona,HI,96745,27,Rural,1200,19.643907,-155.993766,MICE Imputed (Missing),307.6057256,369126.8707
+Kukio Makai Beach Golf Club,87 Mile Marker,Kailua Kona,HI,96745,27,Rural,32700,19.643907,-155.993766,MICE Imputed (Missing),175.7609708,5747383.745
+Kukio Makai Beach Golf Club,87 Mile Marker,Kailua Kona,HI,96745,27,Rural,41700,19.643907,-155.993766,MICE Imputed (Missing),282.7195754,11789406.29
+Kukio Makai Beach Golf Club,87 Mile Marker,Kailua Kona,HI,96745,27,Rural,139000,19.643907,-155.993766,MICE Imputed (Missing),219.2561497,30476604.81
+Kukio Makai Beach Golf Club,87 Mile Marker,Kailua Kona,HI,96745,27,Rural,1105700,19.643907,-155.993766,MICE Imputed (Missing),188.3026503,208206240.5
+Hawaii Kai Golf Course,8902 Kalanianaole Hwy,Honolulu,HI,96825-2821,36,Unknown,2360,21.297835,-157.662671,Tigris (High Reliability),269.3536237,635674.5519
+Hawaii Kai Golf Course,8902 Kalanianaole Hwy,Honolulu,HI,96825-2821,36,Unknown,4300,21.297835,-157.662671,Tigris (High Reliability),269.3536237,1158220.582
+Hawaii Kai Golf Course,8902 Kalanianaole Hwy,Honolulu,HI,96825-2821,36,Unknown,46000,21.297835,-157.662671,Tigris (High Reliability),269.3536237,12390266.69
+Hawaii Kai Golf Course,8902 Kalanianaole Hwy,Honolulu,HI,96825-2821,36,Unknown,97700,21.297835,-157.662671,Tigris (High Reliability),269.3536237,26315849.03
+Hawaii Kai Golf Course,8902 Kalanianaole Hwy,Honolulu,HI,96825-2821,36,Unknown,155200,21.297835,-157.662671,Tigris (High Reliability),269.3536237,41803682.4
+Ewa Beach Golf Club,91-050 Fort Weaver Rd,Ewa Beach,HI,96706-2952,18,Urban,994500,21.315175,-157.992381,MICE Imputed (Cleaned <30 ac),295.6930251,294066713.4
+Hoakalei Country Club At Ocean Pointe,91-1050 Kaileolea Fr,Ewa Beach,HI,96706,18,Urban,994500,21.315711,-157.992522,MICE Imputed (Cleaned <30 ac),134.6727054,133932005.5
+Coral Creek Golf Course,91-1111 Geiger Rd,Ewa Beach,HI,96706-4746,18,Urban,994500,21.3302,-158.032028,OSM (Medium Reliability),195.5577411,194482173.5
+West Loch Municipal Golf Course,91-1126 Okupe St,Ewa Beach,HI,96706-3555,18,Urban,994500,21.368868,-158.024637,Tigris (High Reliability),150.226243,149399998.6
+Hawaii Prince Golf Club,91-1200 Fort Weaver Rd,Ewa Beach,HI,96706-2200,54,Urban,994500,21.330739,-158.021298,Tigris (High Reliability),271.2766737,269784652
+Ewa Villages Golf Course,91-1760 Park Row,Ewa Beach,HI,96706-3633,18,Urban,994500,21.343001,-158.039904,OSM (Medium Reliability),232.3920229,231113866.8
+Kapolei Golf Course,91-701 Farrington Hwy,Kapolei,HI,96707-2646,18,Urban,994500,21.349074,-158.064999,OSM (Medium Reliability),190.9946163,189944145.9
+Barbers Point Golf Course,915 North Rd,Pearl Harbor,HI,96860-4456,18,Urban,994500,21.349992,-157.942824,MICE Imputed (Missing),205.849381,204717209.4
+Ko Olina Golf Club,92-1220 Aliinui Dr,Kapolei,HI,96707-4296,18,Urban,994500,21.33872,-158.120959,OSM (Medium Reliability),187.7678015,186735078.6
+Ted Makalena Golf Course,93-059 Waipio Point Access Rd,Waipahu,HI,96797-3259,18,Urban,994500,21.396544,-157.994877,OSM (Medium Reliability),133.1468784,132414570.6
+Hawaii Country Club,94-1211 Kunia Road,Wahiawa,HI,96786,18,Urban,994500,21.48864,-158.039491,MICE Imputed (Missing),170.0338594,169098673.2
+Royal Kunia Country Club,94-1509 Anonui St,Waipahu,HI,96797-5444,18,Urban,994500,21.40624,-158.025362,OSM (Medium Reliability),154.0494006,153202128.9
+Waikele Golf Club,94-200 Paioa Pl,Waipahu,HI,96797-5669,18,Urban,994500,21.403471,-158.008718,Tigris (High Reliability),36.37480638,36174744.94
+Navy Marine Golf Course,943 Valkenburgh St Bldg 888,Honolulu,HI,96818-3910,18,Urban,994500,21.343934,-157.927828,Tigris (High Reliability),152.6945119,151854692
+Mililani Golf Club,95-176 Kuahelani Ave,Mililani,HI,96789-1523,18,Urban,994500,21.454118,-158.022744,Tigris (High Reliability),126.9229867,126224910.3
+Pearl Country Club,98-535 Kaonohi St,Aiea,HI,96701-2404,18,Urban,994500,21.393313,-157.936107,Tigris (High Reliability),224.7394196,223503352.8
+Volcano Golf and Country Club,99-1261 Pii Mauna,Volcanoes Natl Pk,HI,96718,18,Rural,4580,19.435912,-155.2741,OSM (Medium Reliability),160.3124639,734231.0845
+Volcano Golf and Country Club,99-1261 Pii Mauna,Volcanoes Natl Pk,HI,96718,18,Rural,9350,19.435912,-155.2741,OSM (Medium Reliability),160.3124639,1498921.537
+Volcano Golf and Country Club,99-1261 Pii Mauna,Volcanoes Natl Pk,HI,96718,18,Rural,14400,19.435912,-155.2741,OSM (Medium Reliability),160.3124639,2308499.48
+Volcano Golf and Country Club,99-1261 Pii Mauna,Volcanoes Natl Pk,HI,96718,18,Rural,49200,19.435912,-155.2741,OSM (Medium Reliability),160.3124639,7887373.222
+Volcano Golf and Country Club,99-1261 Pii Mauna,Volcanoes Natl Pk,HI,96718,18,Rural,155200,19.435912,-155.2741,OSM (Medium Reliability),160.3124639,24880494.39
+Cavendish Golf Course,Adjacent to Lodge at Koele,Lanai City,HI,96763,9,Urban,500800,20.831222,-156.916267,Tigris (High Reliability),61.00165268,30549627.66
+Seamountain Golf Course,Highway 11,Pahala,HI,96777,18,Rural,32700,19.140075,-155.516419,OSM (Medium Reliability),193.1790836,6316956.034
+Seamountain Golf Course,Highway 11,Pahala,HI,96777,18,Rural,41700,19.140075,-155.516419,OSM (Medium Reliability),193.1790836,8055567.786
+Seamountain Golf Course,Highway 11,Pahala,HI,96777,18,Rural,126500,19.140075,-155.516419,OSM (Medium Reliability),193.1790836,24437154.08
+Seamountain Golf Course,Highway 11,Pahala,HI,96777,18,Rural,139000,19.140075,-155.516419,OSM (Medium Reliability),193.1790836,26851892.62
+Seamountain Golf Course,Highway 11,Pahala,HI,96777,18,Rural,155200,19.140075,-155.516419,OSM (Medium Reliability),193.1790836,29981393.78
+Hamakua Country Club,Highway 19,Honokaa,HI,96727,9,Rural,32700,20.044114,-155.592416,OSM (Medium Reliability),70.62195097,2309337.797
+Hamakua Country Club,Highway 19,Honokaa,HI,96727,9,Rural,83300,20.044114,-155.592416,OSM (Medium Reliability),70.62195097,5882808.516
+Hamakua Country Club,Highway 19,Honokaa,HI,96727,9,Rural,126500,20.044114,-155.592416,OSM (Medium Reliability),70.62195097,8933676.798
+Hamakua Country Club,Highway 19,Honokaa,HI,96727,9,Rural,139000,20.044114,-155.592416,OSM (Medium Reliability),70.62195097,9816451.185
+Hamakua Country Club,Highway 19,Honokaa,HI,96727,9,Rural,1105700,20.044114,-155.592416,OSM (Medium Reliability),70.62195097,78086691.19
+Ironwood Hills Golf Club,Kalae Highway  Kualapuu,Kualapuu,HI,96757,9,Urban,500800,21.15191,-157.036599,MICE Imputed (Missing),112.2588081,56219211.1
+Kaneohe Klipper Marine Golf Course,Kaneohe Marine Corps Air Stn.,Kaneohe Bay,HI,96863,18,Urban,994500,21.446041,-157.761611,MICE Imputed (Missing),185.5944988,184573729.1
+The Challenge at Manele,One Challenge Drive,Lanai,HI,96763,18,Urban,500800,20.742113,-156.904962,MICE Imputed (Missing),270.4691358,135450943.2
+The Experience at Koele,The Lodge At Koele,Lanai,HI,96763,18,Urban,500800,20.835702,-156.917174,Tigris (High Reliability),61.00165268,30549627.66
