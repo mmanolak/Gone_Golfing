@@ -3,3 +3,24 @@
 .RData
 .Ruserdata
 .agent
+United States April 2025 Shp Files.zip
+us-260413.osm.pbf
+Junk Information/
+.cline_chat
+4 - Writing/
+3 - Scripts and Codes/
+2 - Work/
+1 - Readings/
+00 - General Old/
+00 - Data Sources/
+*.cpg
+*.dbf
+*.prf
+*.shp*
+*.shx
+*.zip
+*.csv
+*.pyc
+*.jls
+*.rds
+*.gpkg
