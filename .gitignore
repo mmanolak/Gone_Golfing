@@ -26,3 +26,9 @@ Junk Information/
 *.rds
 *.gpkg
 *.osm.pbf
+# R session & Windows shortcut bloat
+*.RData
+*.Rhistory
+.Rproj.user/
+*.lnk
+__pycache__/
