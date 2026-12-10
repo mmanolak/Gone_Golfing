@@ -1,0 +1,30 @@
+Package: ostrichR
+Title: Dependencies for The Ostrich Effect (Canonical R Pipeline)
+Version: 0.1.0
+Authors@R: person("Michael", "Manolakis", role = c("aut", "cre"))
+Description: Declares the canonical R package dependencies required to run
+    The Ostrich Effect U.S. golf-course land valuation pipeline (Phases 1-6).
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    biscale,
+    broom,
+    cowplot,
+    furrr,
+    future,
+    ggspatial,
+    kableExtra,
+    knitr,
+    lmtest,
+    mice,
+    parallelly,
+    ranger,
+    readxl,
+    sandwich,
+    scales,
+    sf,
+    this.path,
+    tidyverse,
+    tigris,
+    wooldridge

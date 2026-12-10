@@ -24,11 +24,11 @@ PACKAGES <- c(
     "tidyverse", "wooldridge", "sf", "tigris", "readxl",
     "future", "furrr", "parallelly", "this.path",
     # Phase 3 Economic Merge and MICE Imputation
-    "mice", "VIM", "patchwork", "ggmice",
+    "mice",
     # Phase 4 Econometric Modeling
-    "lmtest", "sandwich", "broom","fixest", "estimatr", "plm", "marginaleffects", "modelsummary",
+    "lmtest", "sandwich", "broom",
     # Phase 6 Images and Graphs
-    "ggspatial", "kableExtra", "xtable", "ggdist", "biscale", "scales", "cowplot", "knitr"
+    "ggspatial", "kableExtra", "biscale", "scales", "cowplot", "knitr"
 )
 
 

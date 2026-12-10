@@ -60,6 +60,10 @@ This repository contains the spatial, econometric, and visualization code for *T
 
 The canonical publication pipeline is implemented in **R** (`Phase_1.R` through `Phase_6.R`). Independent **Python** and **Julia** implementations from the capstone cross-language verification are preserved alongside the R scripts.
 
+- [`packages/`](./packages) — Language-specific dependency bundles for isolated installation:
+  - [`packages/r/`](./packages/r) (`ostrichR`: `DESCRIPTION`) — Canonical R dependencies.
+  - [`packages/python/`](./packages/python) (`ostrich-py`: `pyproject.toml`, `requirements.txt`) — Python parity dependencies.
+  - [`packages/julia/`](./packages/julia) (`OstrichJl`: `Project.toml`) — Julia parity dependencies.
 - [`00 - Data Sources/`](./00%20-%20Data%20Sources) — Raw, read-only source datasets (`00 - Original Data/` and county-level reference files).
 - [`Phase 0 Packages and Details/`](./Phase%200%20Packages%20and%20Details) — Package installation and environment documentation (`install_packages.R`, `packages.qmd`, `purpose.qmd`, plus `install_packages.py` and `install_packages.jl`).
 - [`Phase 1 Parsing/`](./Phase%201%20Parsing) — Course inventory ingestion, 2022 TIGER/Line county FIPS spatial join (`cb = FALSE`), and 5-digit zero-padding (`Phase_1.R`, `Phase_1.py`, `Phase_1.jl`).
@@ -88,6 +92,9 @@ All land-value benchmarks are aligned to **2022**, the most recent year with nat
 
 ## 5. Replication Instructions
 
-1. **Install Dependencies:** Run `Phase 0 Packages and Details/install_packages.R` to install the required R spatial, imputation, and plotting packages.
+1. **Install Dependencies (Choose Your Language):**
+   - **R (Canonical):** `remotes::install_local("packages/r")` (or `Rscript "Phase 0 Packages and Details/install_packages.R"`).
+   - **Python (Capstone Parity):** `pip install ./packages/python` (or `pip install -r packages/python/requirements.txt`).
+   - **Julia (Capstone Parity):** `julia --project=packages/julia -e 'using Pkg; Pkg.instantiate()'` (or `julia "Phase 0 Packages and Details/install_packages.jl"`).
 2. **Execute Pipeline Sequentially:** Run `Phase_1.R` through `Phase_6.R` in order from the repository root. Note that `Phase_3.R` executes `M = 100` Random Forest MICE imputations with a fixed random seed and requires substantial compute time and memory.
 3. **Read-Only Raw Data:** Do not modify files inside `00 - Data Sources/`; all intermediate and final outputs are written within each `Phase` directory.

@@ -18,13 +18,13 @@ const MANIFEST_TOML = joinpath(PROJ_DIR, "Manifest.toml")
 # Project.toml under X-10 but never added here).
 PACKAGES = [
     # Phase 1 Parsing, Phase 2 Spatial Polygons (shared) & Phase 2 Spatial Polygons — parallel processing
-    "CSV", "DataFrames", "GeoDataFrames", "ArchGDAL", "LibGEOS", "XLSX",
+    "CSV", "DataFrames", "GeoDataFrames", "ArchGDAL", "XLSX",
     # Phase 3 Economic Merge and MICE Imputation
     "CategoricalArrays", "Mice", "BetaML",
     # Phase 4 Econometric Modeling
-    "GLM", "CovarianceMatrices", "Distributions",
+    "GLM", "Distributions",
     # Phase 6 Visualization
-    "CairoMakie", "Latexify", "GeoInterfaceMakie", "StatsBase", "ZipFile", "Colors", "Plots"
+    "CairoMakie", "Colors"
 ]
 
 

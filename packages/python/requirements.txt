@@ -1,0 +1,10 @@
+geopandas
+miceforest
+numpy
+openpyxl
+osmium
+pandas
+psutil
+scipy
+shapely
+statsmodels

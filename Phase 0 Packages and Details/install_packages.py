@@ -28,6 +28,7 @@ PACKAGES = [
     ("openpyxl",        "openpyxl"),
     # Phase 2 Spatial Polygons and True Acreage
     ("osmium",          "osmium"),
+    ("psutil",          "psutil"),
     # Note: pygeos is deprecated — its functionality is now in shapely >= 2.0.
     # If on older Shapely, run: pip install pygeos, or upgrade: pip install "shapely>=2.0"
     # Phase 3 Economic Merge and MICE Imputation
@@ -36,12 +37,6 @@ PACKAGES = [
     # Phase 4 Econometric Modeling
     ("scipy",           "scipy"),
     ("statsmodels",     "statsmodels"),
-    # Phase 5 Hawaii Micro-Case Study
-    ("pygris",          "pygris"),
-    # Phase 6 Visualization -- not required by any master script (no Python
-    # arm; see P0-01), kept installed but flagged as unused, not removed here.
-    ("matplotlib",      "matplotlib"),
-    ("seaborn",         "seaborn"),
 ]
 
 
