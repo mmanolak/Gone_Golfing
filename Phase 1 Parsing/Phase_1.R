@@ -1,12 +1,12 @@
 # Purpose: Master pipeline - parse, spatial-join, proxy-merge, and classify
 #          baseline land values for all US golf courses (Phase 1).
-# Inputs:  00 - Data Sources/Original Data/Golf Courses-USA.csv
-#          00 - Data Sources/Original Data/2022 - USDA County Data - Ag Use.csv
-#          00 - Data Sources/Original Data/2024 - FHFA June 20 Land Prices.xlsx
-#          00 - Data Sources/Original Data/tl_2022_us_county.shp (vendored 2026-07-27,
-#            source https://www2.census.gov/geo/tiger/TIGER2022/COUNTY/tl_2022_us_county.zip)
-#          00 - Data Sources/Secondary/2023-rural-urban-continuum-codes.csv (vendored
-#            2026-07-27, source https://www.ers.usda.gov/media/5768/2023-rural-urban-continuum-codes.csv)
+# Inputs:  00 - Data Sources/Original Data - Backup/Golf Courses-USA.csv
+#          00 - Data Sources/Original Data - Backup/2022 USDA County Data - Ag Use.csv
+#          00 - Data Sources/Original Data - Backup/Land Prices - June 20 2024.xlsx
+#          00 - Data Sources/Shapefiles/tl_2022_us_county.shp
+#            (source https://www2.census.gov/geo/tiger/TIGER2022/COUNTY/tl_2022_us_county.zip)
+#          00 - Data Sources/Ag Data/Ruralurbancontinuumcodes2023.csv
+#            (source https://www.ers.usda.gov/media/5768/2023-rural-urban-continuum-codes.csv)
 # Outputs: Phase 1 Parsing/Data/R/R_Phase1_Parsed_Golf_Courses.csv
 #          Phase 1 Parsing/Data/R/R_Phase1_Spatial_Joined_Golf_Courses.csv
 #          Phase 1 Parsing/Data/R/R_Phase1_Valuation_Joined_Golf_Courses.csv
@@ -50,7 +50,7 @@ options(tigris_use_cache = TRUE)
 
 SCRIPT_DIR   <- this.path::this.dir()
 ROOT_DIR     <- file.path(SCRIPT_DIR, "..")
-DATA_DIR     <- file.path(ROOT_DIR, "00 - Data Sources", "Original Data")
+DATA_DIR     <- file.path(ROOT_DIR, "00 - Data Sources", "Original Data - Backup")
 OUTPUT_DIR   <- file.path(SCRIPT_DIR, "Data", "R")
 
 PROV_START <- Sys.time()
@@ -62,13 +62,10 @@ plan(multisession, workers = SAFE_WORKERS)
 if (!dir.exists(OUTPUT_DIR)) dir.create(OUTPUT_DIR, recursive = TRUE)
 
 RAW_CSV      <- file.path(DATA_DIR, "Golf Courses-USA.csv")
-USDA_IN      <- file.path(DATA_DIR, "2022 - USDA County Data - Ag Use.csv")
-FHFA_IN      <- file.path(DATA_DIR, "2024 - FHFA June 20 Land Prices.xlsx")
-# Vendored 2026-07-27 (X-08/Gate-3 policy: no master script performs a network fetch at
-# run time). Source: https://www.ers.usda.gov/media/5768/2023-rural-urban-continuum-codes.csv
-RUCC_CSV     <- file.path(ROOT_DIR, "00 - Data Sources", "Secondary", "2023-rural-urban-continuum-codes.csv")
-# Vendored 2026-07-27. Source: https://www2.census.gov/geo/tiger/TIGER2022/COUNTY/tl_2022_us_county.zip
-COUNTY_SHP   <- file.path(DATA_DIR, "tl_2022_us_county.shp")
+USDA_IN      <- file.path(DATA_DIR, "2022 USDA County Data - Ag Use.csv")
+FHFA_IN      <- file.path(DATA_DIR, "Land Prices - June 20 2024.xlsx")
+RUCC_CSV     <- file.path(ROOT_DIR, "00 - Data Sources", "Ag Data", "Ruralurbancontinuumcodes2023.csv")
+COUNTY_SHP   <- file.path(ROOT_DIR, "00 - Data Sources", "Shapefiles", "tl_2022_us_county.shp")
 
 OUT_PARSED   <- file.path(OUTPUT_DIR, "R_Phase1_Parsed_Golf_Courses.csv")
 OUT_SPATIAL  <- file.path(OUTPUT_DIR, "R_Phase1_Spatial_Joined_Golf_Courses.csv")
@@ -104,7 +101,7 @@ extract_holes <- function(details) {
 
 # === 4. EXECUTION ===
 
-for (path in c(RAW_CSV, USDA_IN, FHFA_IN)) {
+for (path in c(RAW_CSV, USDA_IN, FHFA_IN, RUCC_CSV, COUNTY_SHP)) {
   if (!file.exists(path)) stop(paste("Input file not found:", path))
 }
 

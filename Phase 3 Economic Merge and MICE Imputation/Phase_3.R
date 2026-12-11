@@ -1,27 +1,17 @@
-# Purpose: Complete Phase 3 pipeline - MICE imputation (m=100, Random Forest)
-#          followed by Rubin's Rules pooling to produce a national land-value
-#          point estimate with 95% and 99% CI.
-# Inputs:  Phase 2 Spatial Polygons and True Acreage/Data/R/
-#            R_Phase2_Acreage_Matched_v2.csv
+# Purpose: Canonical Phase 3 pipeline - hardware-independent MICE imputation
+#          (m=100, Random Forest via ranger, fixed seed=42, sequential mice())
+#          followed by Rubin's Rules pooling (v_w = 0, t-distribution df = M-1).
+# Inputs:  Phase 2 Spatial Polygons and True Acreage/Data/R/R_Phase2_Acreage_Matched_v2.csv
 # Outputs: Data/R/R_Imputed_Dataset_{1..100}.csv
+#          Data/R/R_mice_mids.rds
+#          Data/R/R_MICE_Convergence_Diagnostics.csv
+#          Data/R/R_Imputed_Manifest_SHA256.csv
 #          Data/R/R_Rubins_Rules_Summary.csv
 #          Data/R/R_National_Acreage_Summary.csv
-#
-# Rubin's Rules formula summary (m = 100 imputations):
-#   q_bar = mean(Q_i)           -- pooled point estimate
-#   v_w   = mean(var_i)         -- within-imputation variance
-#   v_b   = var(Q_i, ddof=1)    -- between-imputation variance
-#   v_t   = v_w + v_b + v_b/m  -- total variance
-#   se    = sqrt(v_t)
-#   99%CI = q_bar +/- 2.576 * se
-#   95%CI = q_bar +/- 1.960 * se
 
 
 # === 1. LIBRARIES ===
 
-# X-08/Decision 1 (2026-07-27): activate the pinned renv project library before
-# loading any packages, so this script runs against the versions in renv.lock,
-# not whatever happens to be in this machine's personal R library.
 local({
   cmd_args <- commandArgs(trailingOnly = FALSE)
   m <- grep("^--file=", cmd_args)
@@ -36,12 +26,10 @@ local({
 })
 
 suppressPackageStartupMessages({
-  library(wooldridge)   # pre-existing dependency - do not remove
+  library(wooldridge)
   library(tidyverse)
   library(mice)
-  library(future)
-  library(furrr)
-  library(parallelly)
+  library(digest)
   library(this.path)
 })
 
@@ -49,29 +37,30 @@ suppressPackageStartupMessages({
 # === 2. GLOBALS & PATHS ===
 
 SCRIPT_DIR <- this.path::this.dir()
-
 PROV_START <- Sys.time()
 source(file.path(SCRIPT_DIR, "..", "provenance.R"))
 
-INPUT_CSV  <- file.path(
+INPUT_CSV <- file.path(
   SCRIPT_DIR, "..",
   "Phase 2 Spatial Polygons and True Acreage",
   "Data", "R",
   "R_Phase2_Acreage_Matched_v2.csv"
 )
-OUT_DIR <- file.path(SCRIPT_DIR, "Data", "R")
+OUT_DIR         <- file.path(SCRIPT_DIR, "Data", "R")
+OUT_MIDS        <- file.path(OUT_DIR, "R_mice_mids.rds")
+OUT_DIAG_CSV    <- file.path(OUT_DIR, "R_MICE_Convergence_Diagnostics.csv")
+OUT_MANIFEST    <- file.path(OUT_DIR, "R_Imputed_Manifest_SHA256.csv")
 OUT_CSV         <- file.path(OUT_DIR, "R_Rubins_Rules_Summary.csv")
 OUT_ACREAGE_CSV <- file.path(OUT_DIR, "R_National_Acreage_Summary.csv")
 
-M             <- 100
-IMPUTE_COLS   <- c("final_acreage", "Baseline_Value_Per_Acre")
-
-SAFE_WORKERS <- min(availableCores() - 8, 20)
-SAFE_WORKERS <- max(SAFE_WORKERS, 1L)
-options(future.globals.maxSize = 20 * 1024^3)
-plan(multisession, workers = SAFE_WORKERS)
-
-set.seed(42)  # [METHODOLOGY] reproducibility seed for stochastic MICE imputation
+M           <- 100L
+MAXIT       <- 10L
+SEED        <- 42L
+IMPUTE_COLS <- c("final_acreage", "Baseline_Value_Per_Acre")
+PREDICTORS  <- c("Holes", "Ownership_Type", "county_type", "Longitude", "Latitude")
+ID_COLS     <- c("course_id", "Course_Name", "FIPS", "County_Name", "State_Abbr",
+                 "RUCC_2023", "acreage_source", "match_pass", "matched_osm_id",
+                 "poly_share_k")
 
 
 # === 3. FUNCTIONS ===
@@ -80,175 +69,169 @@ pool_acreage <- function(x) {
   q_bar <- mean(x)
   v_b   <- var(x)
   se    <- sqrt(v_b + v_b / length(x))
+  df    <- length(x) - 1L
+  t95   <- qt(0.975, df)
+  t99   <- qt(0.995, df)
   list(
     mean    = q_bar,
     sd_b    = sqrt(v_b),
-    ci95_lo = q_bar - 1.960 * se,
-    ci95_hi = q_bar + 1.960 * se,
-    ci99_lo = q_bar - 2.576 * se,
-    ci99_hi = q_bar + 2.576 * se
+    se      = se,
+    ci95_lo = q_bar - t95 * se,
+    ci95_hi = q_bar + t95 * se,
+    ci99_lo = q_bar - t99 * se,
+    ci99_hi = q_bar + t99 * se
   )
 }
 
 
 # === 4. EXECUTION ===
 
-cat("\n=== STEP 1: MICE IMPUTATION ===\n")
+cat("\n=== STEP 1: HARDWARE-INDEPENDENT MICE IMPUTATION ===\n")
 cat("Loading data from:", INPUT_CSV, "\n")
-
-if (!file.exists(INPUT_CSV)) {
-  stop(sprintf(
-    "\n[FATAL ERROR] Input file not found:\n  %s\nCheck Phase 2 pipeline.",
-    INPUT_CSV
-  ))
-}
+if (!file.exists(INPUT_CSV)) stop("[FATAL] Input file not found: ", INPUT_CSV)
 
 dir.create(OUT_DIR, showWarnings = FALSE, recursive = TRUE)
 
-acreage_df <- read.csv(INPUT_CSV, stringsAsFactors = FALSE)
-cat(
-  "Data loaded successfully. Dimensions:",
-  nrow(acreage_df), "rows,", ncol(acreage_df), "columns\n"
-)
+acreage_df <- read.csv(INPUT_CSV, stringsAsFactors = FALSE) |>
+  mutate(FIPS = str_pad(as.character(FIPS), width = 5, pad = "0"))
 
-cat("\nColumn names in dataset:\n")
-print(names(acreage_df))
+cat(sprintf("Loaded %d rows x %d cols\n", nrow(acreage_df), ncol(acreage_df)))
+cat(sprintf("  Missing final_acreage          : %d\n", sum(is.na(acreage_df$final_acreage))))
+cat(sprintf("  Missing Baseline_Value_Per_Acre: %d\n", sum(is.na(acreage_df$Baseline_Value_Per_Acre))))
 
-cat("\nMissing values check:\n")
-cat("final_acreage - Missing:", sum(is.na(acreage_df$final_acreage)), "\n")
-cat(
-  "Baseline_Value_Per_Acre - Missing:",
-  sum(is.na(acreage_df$Baseline_Value_Per_Acre)), "\n"
-)
+imp_df <- acreage_df[, c(PREDICTORS, IMPUTE_COLS)]
+imp_df$Ownership_Type <- factor(imp_df$Ownership_Type)
+imp_df$county_type    <- factor(imp_df$county_type)
 
-course_col <- if ("Course_Type" %in% names(acreage_df)) {
-  "Course_Type"
-} else {
-  "Ownership_Type"
-}
-
-predictors <- c("Holes", course_col, "county_type", "Longitude", "Latitude")
-
-imp_df <- acreage_df[, c(predictors, IMPUTE_COLS)]
-
-# [METHODOLOGY] explicit per-column method vector (P1-01/D-2) - a bare method="rf" string
-# applies to every column mice() finds with missing data, which would silently promote
-# Holes/Ownership_Type (or any future predictor with a stray NA) to imputation targets
-# alongside the two intended ones. Declaring the schema explicitly makes predictors stay
-# predictors regardless of what Phase 1 does or doesn't leave missing upstream.
 method_vec <- setNames(rep("", ncol(imp_df)), names(imp_df))
 method_vec[IMPUTE_COLS] <- "rf"
 
-cat("\nVariables to be imputed:", paste(IMPUTE_COLS, collapse = ", "), "\n")
-cat("Predictor variables:", paste(predictors, collapse = ", "), "\n")
-
-cat("\nRunning MICE imputation in PARALLEL...\n")
-cat(sprintf(
-  "Parameters: m=%d (datasets), method='rf' (Random Forests), seed=42, workers=%d\n",
-  M, SAFE_WORKERS
-))
-
-# [METHODOLOGY] futuremice - parallel MICE with Random Forest; tree-based to avoid
-#               negative predictions and handle mixed predictor types natively
-imputed_list <- futuremice(
-  data         = imp_df,
-  m            = M,
-  method       = method_vec,
-  parallelseed = 42,
-  maxit        = 10
+cat(sprintf("Running sequential mice::mice(m=%d, maxit=%d, method='rf', seed=%d)...\n",
+            M, MAXIT, SEED))
+set.seed(SEED)
+imputed_mids <- mice(
+  data      = imp_df,
+  m         = M,
+  method    = method_vec,
+  maxit     = MAXIT,
+  seed      = SEED,
+  printFlag = TRUE
 )
 
-cat("\nMICE imputation completed successfully!\n")
+cat("Logged events:\n")
+print(imputed_mids$loggedEvents)
 
-cat("\nSaving imputed datasets to:", OUT_DIR, "\n")
-for (i in 1:M) {
-  complete_data <- complete(imputed_list, i)
+saveRDS(imputed_mids, OUT_MIDS)
+cat(sprintf("[OK] Saved mids object -> %s\n", OUT_MIDS))
 
-  # [METHODOLOGY] floor imputed values at 0 (P3-07) - matches the explicit
-  # clip/clamp Python and Julia both apply after complete(); currently a no-op
-  # against this RF backend's draws, kept for defensive parity across languages
-  complete_data$final_acreage <- pmax(complete_data$final_acreage, 0)
-  complete_data$Baseline_Value_Per_Acre <- pmax(complete_data$Baseline_Value_Per_Acre, 0)
-
-  dataset_file  <- file.path(OUT_DIR, sprintf("R_Imputed_Dataset_%d.csv", i))
-  write.csv(complete_data, dataset_file, row.names = FALSE)
-  cat(sprintf("  Saved: %s\n", dataset_file))
+# Export convergence diagnostics (chainMean and chainVar across iterations & chains)
+diag_rows <- list()
+for (v in IMPUTE_COLS) {
+  cm <- imputed_mids$chainMean[v, , ]
+  cv <- imputed_mids$chainVar[v, , ]
+  for (it in seq_len(ncol(cm))) {
+    diag_rows[[length(diag_rows) + 1L]] <- tibble(
+      variable    = v,
+      iteration   = it,
+      mean_across_chains = mean(cm[, it], na.rm = TRUE),
+      sd_across_chains   = sd(cm[, it], na.rm = TRUE),
+      var_mean_within    = mean(cv[, it], na.rm = TRUE)
+    )
+  }
 }
+diag_df <- bind_rows(diag_rows)
+write_csv(diag_df, OUT_DIAG_CSV)
+cat(sprintf("[OK] Saved convergence diagnostics -> %s\n", OUT_DIAG_CSV))
 
-cat("\n=== MICE Imputation Complete ===\n")
-cat("All", M, "imputed datasets have been saved.\n")
+# Save all M = 100 completed datasets and verify row counts + zero NAs + SHA-256
+bvpa_obs_flag <- !is.na(acreage_df$Baseline_Value_Per_Acre)
+manifest_rows <- vector("list", M)
 
-# --- Rubin's Rules Pooling ---
+for (i in seq_len(M)) {
+  comp <- complete(imputed_mids, i)
+  comp$final_acreage           <- pmax(comp$final_acreage, 0)
+  comp$Baseline_Value_Per_Acre <- pmax(comp$Baseline_Value_Per_Acre, 0)
 
-aggregates  <- numeric(M)
-within_vars <- numeric(M)
+  out_df <- bind_cols(
+    acreage_df[, intersect(ID_COLS, names(acreage_df))],
+    tibble(bvpa_observed = bvpa_obs_flag),
+    comp
+  )
 
-cat("\n=== STEP 2: RUBIN'S RULES POOLING ===\n")
-cat("Loading imputed datasets and computing aggregates\n\n")
-
-for (i in 1:M) {
-  filepath <- file.path(OUT_DIR, sprintf("R_Imputed_Dataset_%d.csv", i))
-
-  if (!file.exists(filepath)) {
-    stop(sprintf("File not found: %s", filepath))
+  if (nrow(out_df) != nrow(acreage_df)) stop("Row count mismatch in imputation ", i)
+  if (anyNA(out_df$final_acreage) || anyNA(out_df$Baseline_Value_Per_Acre)) {
+    stop("Remaining NA detected in imputation ", i)
   }
 
-  df <- read_csv(filepath, show_col_types = FALSE)
-  df$Total_Opportunity_Cost <-
-    df[["final_acreage"]] * df[["Baseline_Value_Per_Acre"]]
+  dataset_file <- file.path(OUT_DIR, sprintf("R_Imputed_Dataset_%d.csv", i))
+  write.csv(out_df, dataset_file, row.names = FALSE)
 
-  aggregates[i]  <- sum(df$Total_Opportunity_Cost, na.rm = TRUE)
-  within_vars[i] <- var(df$Total_Opportunity_Cost, na.rm = TRUE)
+  manifest_rows[[i]] <- tibble(
+    imputation = i,
+    file       = basename(dataset_file),
+    rows       = nrow(out_df),
+    na_acreage = sum(is.na(out_df$final_acreage)),
+    na_bvpa    = sum(is.na(out_df$Baseline_Value_Per_Acre)),
+    sha256     = digest::digest(file = dataset_file, algo = "sha256")
+  )
+}
 
-  cat(sprintf("  Dataset %d:  $%10.3f B\n", i, aggregates[i] / 1e9))
+manifest_df <- bind_rows(manifest_rows)
+write_csv(manifest_df, OUT_MANIFEST)
+cat(sprintf("[OK] Saved %d imputed datasets and SHA-256 manifest -> %s\n", M, OUT_MANIFEST))
+
+
+# --- Step 2: Rubin's Rules Pooling (National Dollar Aggregate) ---
+
+cat("\n=== STEP 2: RUBIN'S RULES POOLING ===\n")
+aggregates      <- numeric(M)
+acreage_totals  <- numeric(M)
+acreage_by_type <- vector("list", M)
+value_by_type   <- vector("list", M)
+
+for (i in seq_len(M)) {
+  filepath <- file.path(OUT_DIR, sprintf("R_Imputed_Dataset_%d.csv", i))
+  df <- read_csv(filepath, show_col_types = FALSE) |>
+    mutate(Total_Opportunity_Cost = final_acreage * Baseline_Value_Per_Acre)
+
+  aggregates[i]     <- sum(df$Total_Opportunity_Cost)
+  acreage_totals[i] <- sum(df$final_acreage)
+
+  by_ct <- df |>
+    group_by(county_type) |>
+    summarise(
+      acreage = sum(final_acreage),
+      value   = sum(Total_Opportunity_Cost),
+      .groups = "drop"
+    ) |>
+    mutate(imputation = i)
+
+  acreage_by_type[[i]] <- by_ct |> select(county_type, acreage, imputation)
+  value_by_type[[i]]   <- by_ct |> select(county_type, value, imputation)
   rm(df); gc()
 }
 
-# P3-XX (2026-07-29): the estimand here is a census total (sum over all N
-# courses in a completed dataset), not a sample estimate -- given a completed
-# dataset the total is known exactly, so the within-imputation sampling
-# variance is zero (Rubin 1987). `within_vars` (var of individual course
-# values within one imputation) is cross-sectional dispersion, not the
-# sampling variance of the SUM estimator -- conflating the two was the
-# original defect. Matches the v_w=0 treatment pool_acreage() already applies
-# below ("within-variance is zero for a spatially fixed attribute"). Old
-# (z-based, misspecified v_w) values retained as [superseded] for the audit
-# trail; point estimate (q_bar) is unaffected -- only SE/CI change.
-cat("\nApplying Rubin's Rules\n")
-
 q_bar   <- mean(aggregates)
-v_w_old <- mean(within_vars)
-v_b     <- var(aggregates)
 v_w     <- 0
+v_b     <- var(aggregates)
 v_t     <- v_w + v_b + v_b / M
 se      <- sqrt(v_t)
-df      <- M - 1
-t95     <- qt(0.975, df); t99 <- qt(0.995, df)
+df_dof  <- M - 1L
+t95     <- qt(0.975, df_dof)
+t99     <- qt(0.995, df_dof)
 ci95_lo <- q_bar - t95 * se
 ci95_hi <- q_bar + t95 * se
 ci99_lo <- q_bar - t99 * se
 ci99_hi <- q_bar + t99 * se
 
-se_old_z    <- sqrt(v_w_old + v_b + v_b / M)
-ci95_lo_old <- q_bar - 1.960 * se_old_z
-ci95_hi_old <- q_bar + 1.960 * se_old_z
-ci99_lo_old <- q_bar - 2.576 * se_old_z
-ci99_hi_old <- q_bar + 2.576 * se_old_z
-
-cat("\n=== RUBIN'S RULES RESULTS (corrected: v_w=0, t-distribution) ===\n")
-cat(sprintf("  Pooled Aggregate National Value:  $%10.3f B\n", q_bar / 1e9))
-cat(sprintf("  Within-Imputation Variance (v_w): %.4e\n",      v_w))
-cat(sprintf("  Between-Imputation Variance (v_b):%.4e\n",      v_b))
-cat(sprintf("  Total Variance (v_t):             %.4e\n",      v_t))
-cat(sprintf("  Standard Error:                   $%10.3f B\n", se / 1e9))
-cat(sprintf(
-  "  99%% Confidence Interval:         $%10.3f B - $%10.3f B\n",
-  ci99_lo / 1e9, ci99_hi / 1e9
-))
-cat(sprintf(
-  "  95%% Confidence Interval:         $%10.3f B - $%10.3f B\n",
-  ci95_lo / 1e9, ci95_hi / 1e9
-))
+cat("\n=== RUBIN'S RULES RESULTS (v_w=0, t-distribution, df=99) ===\n")
+cat(sprintf("  Pooled Aggregate National Value:  $%10.3f B ($%s)\n",
+            q_bar / 1e9, formatC(q_bar, format = "f", digits = 2, big.mark = ",")))
+cat(sprintf("  Between-Imputation Variance (v_b): %.4e\n", v_b))
+cat(sprintf("  Total Variance (v_t):              %.4e\n", v_t))
+cat(sprintf("  Standard Error:                    $%10.3f B\n", se / 1e9))
+cat(sprintf("  95%% CI:                            $%10.3f B - $%10.3f B\n", ci95_lo / 1e9, ci95_hi / 1e9))
+cat(sprintf("  99%% CI:                            $%10.3f B - $%10.3f B\n", ci99_lo / 1e9, ci99_hi / 1e9))
 
 pooled_df <- data.frame(
   Metric = c(
@@ -263,13 +246,7 @@ pooled_df <- data.frame(
     "99% CI Upper ($B)",
     "95% CI Lower ($B)",
     "95% CI Upper ($B)",
-    "[superseded] Within-Imputation Variance (v_w)",
-    "[superseded] Standard Error ($, z-based)",
-    "[superseded] 99% CI Lower ($B, z-based)",
-    "[superseded] 99% CI Upper ($B, z-based)",
-    "[superseded] 95% CI Lower ($B, z-based)",
-    "[superseded] 95% CI Upper ($B, z-based)",
-    paste0("Dataset ", 1:M, " Aggregate ($B)")
+    paste0("Dataset ", seq_len(M), " Aggregate ($B)")
   ),
   Value = c(
     format(q_bar, big.mark = ",", scientific = FALSE),
@@ -278,57 +255,19 @@ pooled_df <- data.frame(
     sprintf("%.4e", v_b),
     sprintf("%.4e", v_t),
     format(se, big.mark = ",", scientific = FALSE),
-    sprintf("%d", df),
+    sprintf("%d", df_dof),
     sprintf("%.3f", ci99_lo / 1e9),
     sprintf("%.3f", ci99_hi / 1e9),
     sprintf("%.3f", ci95_lo / 1e9),
     sprintf("%.3f", ci95_hi / 1e9),
-    sprintf("%.4e", v_w_old),
-    format(se_old_z, big.mark = ",", scientific = FALSE),
-    sprintf("%.3f", ci99_lo_old / 1e9),
-    sprintf("%.3f", ci99_hi_old / 1e9),
-    sprintf("%.3f", ci95_lo_old / 1e9),
-    sprintf("%.3f", ci95_hi_old / 1e9),
     sprintf("%.3f", aggregates / 1e9)
   )
 )
-
 write_csv(pooled_df, OUT_CSV)
-cat(sprintf("\n[OK] Saved -> %s\n", OUT_CSV))
 
-# --- National Acreage Summary ---
-
-cat("\n=== STEP 3: NATIONAL ACREAGE SUMMARY ===\n")
-cat("Computing total U.S. golf course footprint (pooled across imputations)\n\n")
-
-acreage_totals <- numeric(M)
-acreage_by_type <- vector("list", M)
-
-for (i in seq_len(M)) {
-  filepath <- file.path(OUT_DIR, sprintf("R_Imputed_Dataset_%d.csv", i))
-  df_ac    <- read_csv(filepath, show_col_types = FALSE)
-
-  acreage_totals[i] <- sum(df_ac$final_acreage, na.rm = TRUE)
-
-  acreage_by_type[[i]] <- df_ac |>
-    group_by(county_type) |>
-    summarise(acreage = sum(final_acreage, na.rm = TRUE), .groups = "drop") |>
-    mutate(imputation = i)
-
-  cat(sprintf("  Dataset %d:  %s acres  (%s Urban / %s Rural)\n",
-    i,
-    format(round(acreage_totals[i]), big.mark = ","),
-    format(round(filter(acreage_by_type[[i]], county_type == "Urban")$acreage[1]), big.mark = ","),
-    format(round(filter(acreage_by_type[[i]], county_type == "Rural")$acreage[1]), big.mark = ",")
-  ))
-  rm(df_ac); gc()
-}
-
-# [METHODOLOGY] Rubin's Rules (acreage) - between-imputation variance only;
-#               within-variance is zero for a spatially fixed attribute
-nat_pool_ac   <- pool_acreage(acreage_totals)
-all_by_type_ac <- bind_rows(acreage_by_type)
-type_pool_ac  <- all_by_type_ac |>
+nat_pool_ac  <- pool_acreage(acreage_totals)
+all_by_type  <- bind_rows(acreage_by_type)
+type_pool_ac <- all_by_type |>
   group_by(county_type) |>
   summarise(
     pooled_acres = mean(acreage),
@@ -337,28 +276,9 @@ type_pool_ac  <- all_by_type_ac |>
     ci95_hi      = pool_acreage(acreage)$ci95_hi,
     ci99_lo      = pool_acreage(acreage)$ci99_lo,
     ci99_hi      = pool_acreage(acreage)$ci99_hi,
-    .groups = "drop"
+    .groups      = "drop"
   ) |>
   arrange(desc(pooled_acres))
-
-cat(sprintf("\n  Total U.S. Golf Acreage:  %s acres\n",
-  format(round(nat_pool_ac$mean), big.mark = ",")))
-cat(sprintf("  Between-Imputation SD:    %.2f\n", nat_pool_ac$sd_b))
-cat(sprintf("  99%% CI:                   %s - %s acres\n",
-  format(round(nat_pool_ac$ci99_lo), big.mark = ","),
-  format(round(nat_pool_ac$ci99_hi), big.mark = ",")
-))
-cat(sprintf("  95%% CI:                   %s - %s acres\n",
-  format(round(nat_pool_ac$ci95_lo), big.mark = ","),
-  format(round(nat_pool_ac$ci95_hi), big.mark = ",")
-))
-for (i in seq_len(nrow(type_pool_ac))) {
-  row <- type_pool_ac[i, ]
-  cat(sprintf("  %-20s %s acres\n",
-    row$county_type,
-    format(round(row$pooled_acres), big.mark = ",")
-  ))
-}
 
 acreage_summary_df <- bind_rows(
   tibble(
@@ -374,7 +294,7 @@ acreage_summary_df <- bind_rows(
   type_pool_ac |>
     transmute(
       Category          = "By County Type",
-      County_Type       = county_type,
+      County_Type       = as.character(county_type),
       Pooled_Acres      = round(pooled_acres, 2),
       SD_Between        = round(sd_b, 4),
       CI_95_Lower_Acres = round(ci95_lo, 2),
@@ -383,17 +303,12 @@ acreage_summary_df <- bind_rows(
       CI_99_Upper_Acres = round(ci99_hi, 2)
     )
 )
-
 write_csv(acreage_summary_df, OUT_ACREAGE_CSV)
-cat(sprintf("  [OK] Saved -> %s\n", basename(OUT_ACREAGE_CSV)))
 
-cat("\n=== PHASE 3 ANALYSIS COMPLETE ===\n")
-cat("Output files saved to:", OUT_DIR, "\n")
-for (i in 1:M) {
-  cat(sprintf("  - R_Imputed_Dataset_%d.csv\n", i))
-}
-cat("  - R_Rubins_Rules_Summary.csv\n")
-cat("  - R_National_Acreage_Summary.csv\n")
+cat(sprintf("\n[OK] Saved -> %s\n", OUT_CSV))
+cat(sprintf("[OK] Saved -> %s\n", OUT_ACREAGE_CSV))
+cat(sprintf("Total U.S. Golf Acreage: %.2f acres (95%% CI: %.2f - %.2f)\n",
+            nat_pool_ac$mean, nat_pool_ac$ci95_lo, nat_pool_ac$ci95_hi))
 
 record_provenance("Phase 3", "Phase_3.R", SCRIPT_DIR, PROV_START,
-                   M = M, maxit = 10, n_workers = SAFE_WORKERS, seed = 42)
+                  M = M, maxit = MAXIT, n_workers = 1L, seed = SEED)

@@ -61,23 +61,39 @@ cat(sprintf(
   paste(cols_needed, collapse = ", "), before_n - nrow(observed), before_n, nrow(observed)
 ))
 
-# === Fit, identical formula to Phase_4.R, HC1 robust SEs for consistency ===
+# === Fit, identical formula to Phase_4.R, HC1 robust + FIPS county-clustered SEs ===
 model <- lm(Log_Opportunity_Cost ~ Holes + factor(county_type), data = observed)
-robust_se <- coeftest(model, vcov = vcovHC(model, type = "HC1"))
+vcov_hc1 <- vcovHC(model, type = "HC1")
+vcov_cl  <- vcovCL(model, cluster = ~FIPS)
+robust_se  <- coeftest(model, vcov = vcov_hc1)
+cluster_se <- coeftest(model, vcov = vcov_cl)
+r2_val     <- summary(model)$r.squared
 
-cat("\n=== OBSERVED-SUBSET REGRESSION RESULT ===\n")
-cat(sprintf("N = %d\n", nrow(observed)))
+cat("\n=== OBSERVED-SUBSET REGRESSION RESULT (HC1) ===\n")
+cat(sprintf("N = %d, R2 = %.4f\n", nrow(observed), r2_val))
 print(robust_se)
+cat("\n=== OBSERVED-SUBSET REGRESSION RESULT (County-Clustered FIPS) ===\n")
+print(cluster_se)
 
 holes_coef <- coef(model)["Holes"]
 holes_se   <- robust_se["Holes", "Std. Error"]
-cat(sprintf("\nHoles: beta = %.4f, HC1 SE = %.4f, N = %d\n", holes_coef, holes_se, nrow(observed)))
+holes_cl   <- cluster_se["Holes", "Std. Error"]
+cat(sprintf("\nHoles: beta = %.4f, HC1 SE = %.4f, Cluster SE = %.4f, N = %d\n",
+            holes_coef, holes_se, holes_cl, nrow(observed)))
 
 result_df <- data.frame(
   N = nrow(observed),
+  R2 = r2_val,
+  Intercept_Coef = coef(model)["(Intercept)"],
+  Intercept_SE_HC1 = robust_se["(Intercept)", "Std. Error"],
+  Intercept_SE_Cluster = cluster_se["(Intercept)", "Std. Error"],
   Holes_Coef = holes_coef,
   Holes_SE_HC1 = holes_se,
-  Holes_t = holes_coef / holes_se,
+  Holes_SE_Cluster = holes_cl,
+  Holes_t_HC1 = holes_coef / holes_se,
+  Metro_Coef = coef(model)["factor(county_type)Urban"],
+  Metro_SE_HC1 = robust_se["factor(county_type)Urban", "Std. Error"],
+  Metro_SE_Cluster = cluster_se["factor(county_type)Urban", "Std. Error"],
   Run_Date = format(Sys.Date())
 )
 write.csv(result_df, OUT_CSV, row.names = FALSE)
